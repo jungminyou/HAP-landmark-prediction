@@ -1,0 +1,145 @@
+{
+  "description": "Canonical figure provenance from one deterministic real-data run (OMP_NUM_THREADS=1, n_jobs=1). Figure 4 is the single merged Figure4_SHAP.png with a 2x2 A/B/C layout (landscape ratio ~1.38 matching the manuscript figure box). jmir_1200px/ are programmatic resizes (max side 1200 px, white bg).",
+  "run": "real-data deterministic clean run",
+  "submitted_figures": [
+    "Figure1_landmark_design.png",
+    "Figure2_ROC_PR.png",
+    "Figure3_DCA_Calibration.png",
+    "Figure4_SHAP.png"
+  ],
+  "figures": {
+    "Figure1_landmark_design.png": {
+      "source_script": "manual schematic (embedded in manuscript)",
+      "full_resolution": {
+        "file": "figures/Figure1_landmark_design.png",
+        "size": [
+          1900,
+          1305
+        ],
+        "sha256": "5a0c3435bea3e6a2f4a0de7d68e57f26a28efe839d6b200bfcd5c7565d018970"
+      },
+      "jmir_1200px": {
+        "file": "figures/jmir_1200px/Figure1_landmark_design.png",
+        "size": [
+          1200,
+          824
+        ],
+        "sha256": "4193713f07ade26bb9d4392deca9303ff6135ab2f908f0514cbf35082fc56242"
+      }
+    },
+    "Figure2_ROC_PR.png": {
+      "source_script": "src/08_figure2_roc_pr.py",
+      "full_resolution": {
+        "file": "figures/Figure2_ROC_PR.png",
+        "size": [
+          3116,
+          1530
+        ],
+        "sha256": "bc3975227c5d9eb118fcb1521c163a8e500fe62b1e7c3fcb7e19f5723bcae568"
+      },
+      "jmir_1200px": {
+        "file": "figures/jmir_1200px/Figure2_ROC_PR.png",
+        "size": [
+          1200,
+          589
+        ],
+        "sha256": "c4df86acb913e50fe82c24ca8b34cfce635659e204e08be9e2868fa2da87d65b"
+      }
+    },
+    "Figure3_DCA_Calibration.png": {
+      "source_script": "src/09_figure3_dca_calibration.py",
+      "full_resolution": {
+        "file": "figures/Figure3_DCA_Calibration.png",
+        "size": [
+          3613,
+          1755
+        ],
+        "sha256": "6274dc7a687a3ad725e2531e42b83be81d5b0867fedfc7efe17c78db4361d408"
+      },
+      "jmir_1200px": {
+        "file": "figures/jmir_1200px/Figure3_DCA_Calibration.png",
+        "size": [
+          1200,
+          583
+        ],
+        "sha256": "62023090f37501ea4b8c75bd742f7cb035b80aa840c9faa1d5b59b24db45e75b"
+      }
+    },
+    "Figure4A_SHAP_aki.png": {
+      "source_script": "src/10_figure4_shap.py (panel source)",
+      "full_resolution": {
+        "file": "figures/Figure4A_SHAP_aki.png",
+        "size": [
+          2419,
+          1772
+        ],
+        "sha256": "553529d7a01d5c4ec1b6cdb0a6a511aedfd056f78181d70865af244e578b63c8"
+      },
+      "jmir_1200px": {
+        "file": "figures/jmir_1200px/Figure4A_SHAP_aki.png",
+        "size": [
+          1200,
+          879
+        ],
+        "sha256": "5e91523bfd8b14c14fb8ad3cdf3c68310488de7ec2af313cf6f31bfe3f2bd59a"
+      }
+    },
+    "Figure4B_SHAP_shock.png": {
+      "source_script": "src/10_figure4_shap.py (panel source)",
+      "full_resolution": {
+        "file": "figures/Figure4B_SHAP_shock.png",
+        "size": [
+          2458,
+          1772
+        ],
+        "sha256": "bcb5d3c45dec1c9cd95875ea09febbf817631c6e00c257c43700362576db9cc5"
+      },
+      "jmir_1200px": {
+        "file": "figures/jmir_1200px/Figure4B_SHAP_shock.png",
+        "size": [
+          1200,
+          865
+        ],
+        "sha256": "418fe4c450b6cfd5c4202c04f99ce591d32f21a21b40ad988f8c423a6de940f7"
+      }
+    },
+    "Figure4C_SHAP_composite.png": {
+      "source_script": "src/10_figure4_shap.py (panel source)",
+      "full_resolution": {
+        "file": "figures/Figure4C_SHAP_composite.png",
+        "size": [
+          2447,
+          1772
+        ],
+        "sha256": "17896c68f3f9807ce1a6c823771d3a840081bf3d4e3c8cfe8998fb18ea78aac8"
+      },
+      "jmir_1200px": {
+        "file": "figures/jmir_1200px/Figure4C_SHAP_composite.png",
+        "size": [
+          1200,
+          869
+        ],
+        "sha256": "6500c697a80f531560f370e562517a9ad17501577cb19cf3d7f44319eb7f021f"
+      }
+    },
+    "Figure4_SHAP.png": {
+      "source_script": "src/10_figure4_shap.py (2x2 A/B/C layout)",
+      "full_resolution": {
+        "file": "figures/Figure4_SHAP.png",
+        "size": [
+          4956,
+          3584
+        ],
+        "sha256": "9a6e9c9f36dd3705c48b0bbfa9a6c23a7ff654593350484c8245d32831fea34d"
+      },
+      "jmir_1200px": {
+        "file": "figures/jmir_1200px/Figure4_SHAP.png",
+        "size": [
+          1200,
+          868
+        ],
+        "sha256": "fe1e4f9f1f5e862fcde4844902f5a06f066da0dfc52571dcbf971538b02a72c5"
+      }
+    }
+  }
+}

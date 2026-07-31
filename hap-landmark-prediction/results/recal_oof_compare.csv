@@ -1,0 +1,19 @@
+outcome,fit,cal,AUROC,Brier,cal_slope,cal_intercept,ECE,NB10
+AKI,in-sample,Raw,0.772,0.041,0.528,-2.223,0.061,-0.01
+AKI,in-sample,Platt,0.772,0.025,0.24,-0.697,0.025,-0.0
+AKI,in-sample,Isotonic,0.508,0.025,0.097,-2.345,0.026,-0.0
+AKI,OOF,Raw,0.772,0.041,0.528,-2.223,0.061,-0.01
+AKI,OOF,Platt,0.772,0.024,2.164,4.009,0.0,0.0
+AKI,OOF,Isotonic,0.769,0.024,2.19,4.034,0.0,0.0
+Septic shock,in-sample,Raw,0.754,0.166,0.529,-1.625,0.191,0.053
+Septic shock,in-sample,Platt,0.754,0.128,0.272,-1.019,0.102,0.05
+Septic shock,in-sample,Isotonic,0.742,0.134,0.146,-0.96,0.121,0.043
+Septic shock,OOF,Raw,0.754,0.166,0.529,-1.625,0.191,0.053
+Septic shock,OOF,Platt,0.754,0.103,0.784,-0.424,0.028,0.062
+Septic shock,OOF,Isotonic,0.755,0.106,0.614,-0.72,0.035,0.066
+Composite,in-sample,Raw,0.765,0.178,0.869,-1.788,0.26,0.032
+Composite,in-sample,Platt,0.765,0.109,0.532,-0.736,0.062,0.062
+Composite,in-sample,Isotonic,0.751,0.113,0.358,-0.998,0.067,0.058
+Composite,OOF,Raw,0.765,0.178,0.869,-1.788,0.26,0.032
+Composite,OOF,Platt,0.765,0.099,0.989,0.139,0.04,0.062
+Composite,OOF,Isotonic,0.746,0.102,0.76,-0.283,0.037,0.058

@@ -1,0 +1,4134 @@
+{
+ "best": {
+  "aki": "Summary/XGBoost",
+  "shock": "Trajectory/XGBoost",
+  "composite": "Trajectory/Logistic"
+ },
+ "selected_config": {
+  "aki": {
+   "selected": "Summary/XGBoost",
+   "cv_oof_auroc": 0.640381,
+   "runner_up": "Summary/Logistic",
+   "runner_up_cv_oof_auroc": 0.591035,
+   "margin": 0.049345
+  },
+  "shock": {
+   "selected": "Trajectory/XGBoost",
+   "cv_oof_auroc": 0.787275,
+   "runner_up": "Summary/XGBoost",
+   "runner_up_cv_oof_auroc": 0.784102,
+   "margin": 0.003174
+  },
+  "composite": {
+   "selected": "Trajectory/Logistic",
+   "cv_oof_auroc": 0.762078,
+   "runner_up": "Summary/XGBoost",
+   "runner_up_cv_oof_auroc": 0.761757,
+   "margin": 0.000321
+  }
+ },
+ "flow": {
+  "shock": {
+   "prev_day0": 134,
+   "pts_before": 329,
+   "at_risk_pts": 324,
+   "pd_before": 5033,
+   "person_days": 3431,
+   "censored": 1602,
+   "pct_censored": 31.8,
+   "pos": 410,
+   "pts_pos": 194,
+   "tr_pts": 227,
+   "te_pts": 97,
+   "tr_pd": 2378,
+   "te_pd": 1053,
+   "tr_pos": 275,
+   "te_pos": 135,
+   "tr_pts_pos": 136,
+   "te_pts_pos": 58
+  },
+  "aki": {
+   "prev_day0": 66,
+   "pts_before": 397,
+   "at_risk_pts": 371,
+   "pd_before": 10032,
+   "person_days": 5714,
+   "censored": 4318,
+   "pct_censored": 43.0,
+   "pos": 136,
+   "pts_pos": 57,
+   "tr_pts": 260,
+   "te_pts": 111,
+   "tr_pd": 3992,
+   "te_pd": 1722,
+   "tr_pos": 93,
+   "te_pos": 43,
+   "tr_pts_pos": 40,
+   "te_pts_pos": 17
+  },
+  "composite": {
+   "prev_day0": 167,
+   "pts_before": 296,
+   "at_risk_pts": 292,
+   "pd_before": 4566,
+   "person_days": 3144,
+   "censored": 1422,
+   "pct_censored": 31.1,
+   "pos": 385,
+   "pts_pos": 178,
+   "tr_pts": 205,
+   "te_pts": 87,
+   "tr_pd": 2214,
+   "te_pd": 930,
+   "tr_pos": 270,
+   "te_pos": 115,
+   "tr_pts_pos": 125,
+   "te_pts_pos": 53
+  }
+ },
+ "table3": [
+  {
+   "outcome": "AKI",
+   "best": "Summary/XGBoost",
+   "comparator": "Summary/Logistic",
+   "delta_auroc": 0.005,
+   "bs_ci_lo": -0.103,
+   "bs_ci_hi": 0.115
+  },
+  {
+   "outcome": "AKI",
+   "best": "Summary/XGBoost",
+   "comparator": "Trajectory/Logistic",
+   "delta_auroc": 0.131,
+   "bs_ci_lo": -0.019,
+   "bs_ci_hi": 0.287
+  },
+  {
+   "outcome": "AKI",
+   "best": "Summary/XGBoost",
+   "comparator": "Trajectory/XGBoost",
+   "delta_auroc": 0.1,
+   "bs_ci_lo": 0.002,
+   "bs_ci_hi": 0.197
+  },
+  {
+   "outcome": "AKI",
+   "best": "Summary/XGBoost",
+   "comparator": "Trajectory/LSTM",
+   "delta_auroc": 0.175,
+   "bs_ci_lo": 0.028,
+   "bs_ci_hi": 0.344
+  },
+  {
+   "outcome": "Septic shock",
+   "best": "Trajectory/XGBoost",
+   "comparator": "Summary/Logistic",
+   "delta_auroc": -0.014,
+   "bs_ci_lo": -0.073,
+   "bs_ci_hi": 0.045
+  },
+  {
+   "outcome": "Septic shock",
+   "best": "Trajectory/XGBoost",
+   "comparator": "Summary/XGBoost",
+   "delta_auroc": -0.014,
+   "bs_ci_lo": -0.061,
+   "bs_ci_hi": 0.029
+  },
+  {
+   "outcome": "Septic shock",
+   "best": "Trajectory/XGBoost",
+   "comparator": "Trajectory/Logistic",
+   "delta_auroc": 0.049,
+   "bs_ci_lo": -0.01,
+   "bs_ci_hi": 0.109
+  },
+  {
+   "outcome": "Septic shock",
+   "best": "Trajectory/XGBoost",
+   "comparator": "Trajectory/LSTM",
+   "delta_auroc": 0.106,
+   "bs_ci_lo": 0.026,
+   "bs_ci_hi": 0.185
+  },
+  {
+   "outcome": "Composite",
+   "best": "Trajectory/Logistic",
+   "comparator": "Summary/Logistic",
+   "delta_auroc": -0.033,
+   "bs_ci_lo": -0.087,
+   "bs_ci_hi": 0.025
+  },
+  {
+   "outcome": "Composite",
+   "best": "Trajectory/Logistic",
+   "comparator": "Summary/XGBoost",
+   "delta_auroc": 0.03,
+   "bs_ci_lo": -0.04,
+   "bs_ci_hi": 0.098
+  },
+  {
+   "outcome": "Composite",
+   "best": "Trajectory/Logistic",
+   "comparator": "Trajectory/XGBoost",
+   "delta_auroc": 0.016,
+   "bs_ci_lo": -0.035,
+   "bs_ci_hi": 0.067
+  },
+  {
+   "outcome": "Composite",
+   "best": "Trajectory/Logistic",
+   "comparator": "Trajectory/LSTM",
+   "delta_auroc": 0.075,
+   "bs_ci_lo": -0.005,
+   "bs_ci_hi": 0.163
+  }
+ ],
+ "table5": [
+  {
+   "Outcome": "aki",
+   "test_pos": 43,
+   "traj_current": 0.6723,
+   "traj_slope": 0.5578,
+   "traj_all": 0.64,
+   "vital_summary": 0.7502,
+   "lab_only": 0.5543,
+   "nursing_only": 0.5547,
+   "vital_as_traj": 0.64,
+   "vital_as_summary": 0.7502
+  },
+  {
+   "Outcome": "shock",
+   "test_pos": 135,
+   "traj_current": 0.7733,
+   "traj_slope": 0.6761,
+   "traj_all": 0.7607,
+   "vital_summary": 0.7388,
+   "lab_only": 0.617,
+   "nursing_only": 0.5705,
+   "vital_as_traj": 0.7607,
+   "vital_as_summary": 0.7388
+  },
+  {
+   "Outcome": "composite",
+   "test_pos": 115,
+   "traj_current": 0.7397,
+   "traj_slope": 0.6488,
+   "traj_all": 0.7472,
+   "vital_summary": 0.7698,
+   "lab_only": 0.5685,
+   "nursing_only": 0.7027,
+   "vital_as_traj": 0.7472,
+   "vital_as_summary": 0.7698
+  }
+ ],
+ "subgroup": [
+  {
+   "Outcome": "AKI",
+   "Group": "Overall",
+   "n": 1722,
+   "events": 43,
+   "AUROC": 0.772,
+   "lo": 0.672,
+   "hi": 0.877,
+   "AUPRC": 0.088
+  },
+  {
+   "Outcome": "AKI",
+   "Group": "Male",
+   "n": 1067,
+   "events": 22,
+   "AUROC": 0.831,
+   "lo": 0.709,
+   "hi": 0.941,
+   "AUPRC": 0.089
+  },
+  {
+   "Outcome": "AKI",
+   "Group": "Female",
+   "n": 655,
+   "events": 21,
+   "AUROC": 0.708,
+   "lo": 0.563,
+   "hi": 0.845,
+   "AUPRC": 0.157
+  },
+  {
+   "Outcome": "AKI",
+   "Group": "Age <75",
+   "n": 533,
+   "events": 14,
+   "AUROC": 0.742,
+   "lo": 0.568,
+   "hi": 0.938,
+   "AUPRC": 0.066
+  },
+  {
+   "Outcome": "AKI",
+   "Group": "Age \u226575",
+   "n": 1189,
+   "events": 29,
+   "AUROC": 0.794,
+   "lo": 0.675,
+   "hi": 0.905,
+   "AUPRC": 0.108
+  },
+  {
+   "Outcome": "Septic shock",
+   "Group": "Overall",
+   "n": 1053,
+   "events": 135,
+   "AUROC": 0.754,
+   "lo": 0.66,
+   "hi": 0.84,
+   "AUPRC": 0.302
+  },
+  {
+   "Outcome": "Septic shock",
+   "Group": "Male",
+   "n": 752,
+   "events": 86,
+   "AUROC": 0.745,
+   "lo": 0.639,
+   "hi": 0.85,
+   "AUPRC": 0.277
+  },
+  {
+   "Outcome": "Septic shock",
+   "Group": "Female",
+   "n": 301,
+   "events": 49,
+   "AUROC": 0.763,
+   "lo": 0.647,
+   "hi": 0.879,
+   "AUPRC": 0.391
+  },
+  {
+   "Outcome": "Septic shock",
+   "Group": "Age <75",
+   "n": 396,
+   "events": 59,
+   "AUROC": 0.742,
+   "lo": 0.633,
+   "hi": 0.845,
+   "AUPRC": 0.374
+  },
+  {
+   "Outcome": "Septic shock",
+   "Group": "Age \u226575",
+   "n": 657,
+   "events": 76,
+   "AUROC": 0.76,
+   "lo": 0.644,
+   "hi": 0.863,
+   "AUPRC": 0.273
+  },
+  {
+   "Outcome": "Composite",
+   "Group": "Overall",
+   "n": 930,
+   "events": 115,
+   "AUROC": 0.765,
+   "lo": 0.672,
+   "hi": 0.859,
+   "AUPRC": 0.288
+  },
+  {
+   "Outcome": "Composite",
+   "Group": "Male",
+   "n": 683,
+   "events": 87,
+   "AUROC": 0.69,
+   "lo": 0.568,
+   "hi": 0.809,
+   "AUPRC": 0.211
+  },
+  {
+   "Outcome": "Composite",
+   "Group": "Female",
+   "n": 247,
+   "events": 28,
+   "AUROC": 0.923,
+   "lo": 0.826,
+   "hi": 0.98,
+   "AUPRC": 0.664
+  },
+  {
+   "Outcome": "Composite",
+   "Group": "Age <75",
+   "n": 418,
+   "events": 37,
+   "AUROC": 0.751,
+   "lo": 0.604,
+   "hi": 0.892,
+   "AUPRC": 0.177
+  },
+  {
+   "Outcome": "Composite",
+   "Group": "Age \u226575",
+   "n": 512,
+   "events": 78,
+   "AUROC": 0.764,
+   "lo": 0.648,
+   "hi": 0.878,
+   "AUPRC": 0.367
+  }
+ ],
+ "sens": [
+  {
+   "Outcome": "AKI",
+   "AUROC_excl_day": 0.772,
+   "AUROC_incl_day": 0.76,
+   "delta": -0.013
+  },
+  {
+   "Outcome": "Septic shock",
+   "AUROC_excl_day": 0.754,
+   "AUROC_incl_day": 0.778,
+   "delta": 0.024
+  },
+  {
+   "Outcome": "Composite",
+   "AUROC_excl_day": 0.765,
+   "AUROC_incl_day": 0.767,
+   "delta": 0.002
+  }
+ ],
+ "shap": [
+  {
+   "outcome": "aki",
+   "feature": "Eosinophil(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.3772,
+   "share_pct": 4.82
+  },
+  {
+   "outcome": "aki",
+   "feature": "Monocyte(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.3771,
+   "share_pct": 4.81
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_SBP_std",
+   "block": "vital summary",
+   "mean_abs_shap": 0.3726,
+   "share_pct": 4.76
+  },
+  {
+   "outcome": "aki",
+   "feature": "Eosinophil(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.3713,
+   "share_pct": 4.74
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_DBP_count",
+   "block": "vital summary",
+   "mean_abs_shap": 0.3012,
+   "share_pct": 3.85
+  },
+  {
+   "outcome": "aki",
+   "feature": "PDW(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.288,
+   "share_pct": 3.68
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\ud638\ud761_mean",
+   "block": "vital summary",
+   "mean_abs_shap": 0.2346,
+   "share_pct": 2.99
+  },
+  {
+   "outcome": "aki",
+   "feature": "CRP (C-Reactive Protein)[Serum]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.2341,
+   "share_pct": 2.99
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\uccb4\uc628_mean",
+   "block": "vital summary",
+   "mean_abs_shap": 0.2328,
+   "share_pct": 2.97
+  },
+  {
+   "outcome": "aki",
+   "feature": "Lymphocyte(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.2125,
+   "share_pct": 2.71
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_DBP_std",
+   "block": "vital summary",
+   "mean_abs_shap": 0.2111,
+   "share_pct": 2.7
+  },
+  {
+   "outcome": "aki",
+   "feature": "LUC(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1896,
+   "share_pct": 2.42
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_DBP_max",
+   "block": "vital summary",
+   "mean_abs_shap": 0.1879,
+   "share_pct": 2.4
+  },
+  {
+   "outcome": "aki",
+   "feature": "MCH[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1835,
+   "share_pct": 2.34
+  },
+  {
+   "outcome": "aki",
+   "feature": "RBC COUNT[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1623,
+   "share_pct": 2.07
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uacfc\uac70\ub825_\ub2f9\ub1e8",
+   "block": "nursing",
+   "mean_abs_shap": 0.1608,
+   "share_pct": 2.05
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\ud638\ud761_std",
+   "block": "vital summary",
+   "mean_abs_shap": 0.151,
+   "share_pct": 1.93
+  },
+  {
+   "outcome": "aki",
+   "feature": "MCV[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1459,
+   "share_pct": 1.86
+  },
+  {
+   "outcome": "aki",
+   "feature": "MPV[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1446,
+   "share_pct": 1.85
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\ub9e5\ubc15_min",
+   "block": "vital summary",
+   "mean_abs_shap": 0.1339,
+   "share_pct": 1.71
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\ud638\ud761_median",
+   "block": "vital summary",
+   "mean_abs_shap": 0.1275,
+   "share_pct": 1.63
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_SBP_min",
+   "block": "vital summary",
+   "mean_abs_shap": 0.1226,
+   "share_pct": 1.57
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\uccb4\uc628_min",
+   "block": "vital summary",
+   "mean_abs_shap": 0.1227,
+   "share_pct": 1.57
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\ub9e5\ubc15_mean",
+   "block": "vital summary",
+   "mean_abs_shap": 0.1192,
+   "share_pct": 1.52
+  },
+  {
+   "outcome": "aki",
+   "feature": "Age",
+   "block": "demographics",
+   "mean_abs_shap": 0.1094,
+   "share_pct": 1.4
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_SBP_count",
+   "block": "vital summary",
+   "mean_abs_shap": 0.1086,
+   "share_pct": 1.39
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\ub9e5\ubc15_count",
+   "block": "vital summary",
+   "mean_abs_shap": 0.1078,
+   "share_pct": 1.38
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_SBP_mean",
+   "block": "vital summary",
+   "mean_abs_shap": 0.1032,
+   "share_pct": 1.32
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\ub9e5\ubc15_max",
+   "block": "vital summary",
+   "mean_abs_shap": 0.1029,
+   "share_pct": 1.31
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_DBP_median",
+   "block": "vital summary",
+   "mean_abs_shap": 0.1014,
+   "share_pct": 1.29
+  },
+  {
+   "outcome": "aki",
+   "feature": "\ud638\ud761\uae30\uacc4",
+   "block": "nursing",
+   "mean_abs_shap": 0.1005,
+   "share_pct": 1.28
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\ud638\ud761_count",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0997,
+   "share_pct": 1.27
+  },
+  {
+   "outcome": "aki",
+   "feature": "RDW[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0995,
+   "share_pct": 1.27
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\uccb4\uc628_std",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0987,
+   "share_pct": 1.26
+  },
+  {
+   "outcome": "aki",
+   "feature": "Lymphocyte(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0949,
+   "share_pct": 1.21
+  },
+  {
+   "outcome": "aki",
+   "feature": "Delta neutrophil 1[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.092,
+   "share_pct": 1.17
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\uccb4\uc628_count",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0868,
+   "share_pct": 1.11
+  },
+  {
+   "outcome": "aki",
+   "feature": "LUC(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0774,
+   "share_pct": 0.99
+  },
+  {
+   "outcome": "aki",
+   "feature": "MCHC[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0765,
+   "share_pct": 0.98
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\ub9e5\ubc15_std",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0751,
+   "share_pct": 0.96
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uacfc\uac70\ub825_\uc554",
+   "block": "nursing",
+   "mean_abs_shap": 0.0749,
+   "share_pct": 0.96
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uacfc\uac70\ub825_\uacb0\ud575",
+   "block": "nursing",
+   "mean_abs_shap": 0.0716,
+   "share_pct": 0.91
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\ud638\ud761_max",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0693,
+   "share_pct": 0.88
+  },
+  {
+   "outcome": "aki",
+   "feature": "Hct[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0649,
+   "share_pct": 0.83
+  },
+  {
+   "outcome": "aki",
+   "feature": "Monocyte(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0613,
+   "share_pct": 0.78
+  },
+  {
+   "outcome": "aki",
+   "feature": "Neutrophil(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0604,
+   "share_pct": 0.77
+  },
+  {
+   "outcome": "aki",
+   "feature": "Sex",
+   "block": "demographics",
+   "mean_abs_shap": 0.0593,
+   "share_pct": 0.76
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_DBP_min",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0558,
+   "share_pct": 0.71
+  },
+  {
+   "outcome": "aki",
+   "feature": "Basophil(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.05,
+   "share_pct": 0.64
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_DBP_mean",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0482,
+   "share_pct": 0.62
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\ub9e5\ubc15_median",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0467,
+   "share_pct": 0.6
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_SBP_median",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0466,
+   "share_pct": 0.59
+  },
+  {
+   "outcome": "aki",
+   "feature": "Hemoglobin[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0405,
+   "share_pct": 0.52
+  },
+  {
+   "outcome": "aki",
+   "feature": "Polymorphonuclear leukocytes[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.039,
+   "share_pct": 0.5
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\uccb4\uc628_max",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0371,
+   "share_pct": 0.47
+  },
+  {
+   "outcome": "aki",
+   "feature": "Delta neutrophil 2[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0362,
+   "share_pct": 0.46
+  },
+  {
+   "outcome": "aki",
+   "feature": "Neutrophil(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0361,
+   "share_pct": 0.46
+  },
+  {
+   "outcome": "aki",
+   "feature": "WBC COUNT[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0347,
+   "share_pct": 0.44
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\ud638\ud761_min",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0338,
+   "share_pct": 0.43
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_\uccb4\uc628_median",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0327,
+   "share_pct": 0.42
+  },
+  {
+   "outcome": "aki",
+   "feature": "vs_SBP_max",
+   "block": "vital summary",
+   "mean_abs_shap": 0.0294,
+   "share_pct": 0.37
+  },
+  {
+   "outcome": "aki",
+   "feature": "Thrombotic microangiopathy score[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0269,
+   "share_pct": 0.34
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uae30\ub2a5\ud3c9\uac00",
+   "block": "nursing",
+   "mean_abs_shap": 0.0157,
+   "share_pct": 0.2
+  },
+  {
+   "outcome": "aki",
+   "feature": "\ubc30\ub1e8_catheter",
+   "block": "nursing",
+   "mean_abs_shap": 0.0112,
+   "share_pct": 0.14
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uacfc\uac70\ub825_\uace0\ud608\uc554",
+   "block": "nursing",
+   "mean_abs_shap": 0.0095,
+   "share_pct": 0.12
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc2e0\uacbd\uacc4_\uc758\uc0ac\uc18c\ud1b5",
+   "block": "nursing",
+   "mean_abs_shap": 0.0088,
+   "share_pct": 0.11
+  },
+  {
+   "outcome": "aki",
+   "feature": "CRP (high-sensitivity)[Serum]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0054,
+   "share_pct": 0.07
+  },
+  {
+   "outcome": "aki",
+   "feature": "Weakness ",
+   "block": "nursing",
+   "mean_abs_shap": 0.0049,
+   "share_pct": 0.06
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc18c\ud654\uae30\uacc4",
+   "block": "nursing",
+   "mean_abs_shap": 0.005,
+   "share_pct": 0.06
+  },
+  {
+   "outcome": "aki",
+   "feature": "Feeding tube",
+   "block": "nursing",
+   "mean_abs_shap": 0.0049,
+   "share_pct": 0.06
+  },
+  {
+   "outcome": "aki",
+   "feature": "ADL_\ub099\uc0c1",
+   "block": "nursing",
+   "mean_abs_shap": 0.0046,
+   "share_pct": 0.06
+  },
+  {
+   "outcome": "aki",
+   "feature": "Basophil(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0031,
+   "share_pct": 0.04
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc601\uc591\uc0c1\ud0dc_\uccb4\uc911\ubcc0\ud6543\uac1c\uc6d4",
+   "block": "nursing",
+   "mean_abs_shap": 0.002,
+   "share_pct": 0.03
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc601\uc591\uc0c1\ud0dc_\uccb4\uc911\ubcc0\ud654",
+   "block": "nursing",
+   "mean_abs_shap": 0.0024,
+   "share_pct": 0.03
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc21c\ud658\uae30\uacc4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0018,
+   "share_pct": 0.02
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc6b4\ub3d9",
+   "block": "nursing",
+   "mean_abs_shap": 0.001,
+   "share_pct": 0.01
+  },
+  {
+   "outcome": "aki",
+   "feature": "PDW(fL)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "PLT Count[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "nRBC(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc2e0\uacbd\uacc4_\uc9c0\ub0a8\ub825",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\ud761\uc5f0\ub825",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\ud1b5\uc99d",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\ubc30\ubcc0\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\ubc30\ub1e8\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc2e0\uacbd\uacc4_\ub9c8\ube44",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc74c\uc8fc\ub825",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\ubcf4\ud638\uc790",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc2dc\ub825\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc21c\ud658\uae30\uacc4_\ubd80\uc885",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc2e0\uacbd\uacc4_\uc815\uc11c",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "ADL",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uacfc\uac70\ub825_\uac04\uc5fc",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc601\uc591\uc0c1\ud0dc_\uccb4\uc911\ubcc0\ud6541\uac1c\uc6d4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uccad\ub825\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uacb0\ud63c\uc0c1\ud0dc",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\ud53c\ubd80_\uc0c1\ucc98",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "ADL_\ubcf4\uc870\uae30",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc218\uba74\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\ud22c\uc57d\uac1c\uc218",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc785\uc6d0 \ubc0f \uc218\uc220",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "aki",
+   "feature": "\uc18c\ud658\uae30\uacc4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "sbp_FPCA1_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.4694,
+   "share_pct": 8.2
+  },
+  {
+   "outcome": "composite",
+   "feature": "pulse_FPCA1_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.3184,
+   "share_pct": 5.57
+  },
+  {
+   "outcome": "composite",
+   "feature": "respiration_FPCA1_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.2871,
+   "share_pct": 5.02
+  },
+  {
+   "outcome": "composite",
+   "feature": "Neutrophil(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.2517,
+   "share_pct": 4.4
+  },
+  {
+   "outcome": "composite",
+   "feature": "dbp_FPCA1_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.2321,
+   "share_pct": 4.06
+  },
+  {
+   "outcome": "composite",
+   "feature": "Lymphocyte(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.2176,
+   "share_pct": 3.8
+  },
+  {
+   "outcome": "composite",
+   "feature": "Polymorphonuclear leukocytes[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1994,
+   "share_pct": 3.48
+  },
+  {
+   "outcome": "composite",
+   "feature": "Thrombotic microangiopathy score[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1969,
+   "share_pct": 3.44
+  },
+  {
+   "outcome": "composite",
+   "feature": "Neutrophil(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1798,
+   "share_pct": 3.14
+  },
+  {
+   "outcome": "composite",
+   "feature": "PDW(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1762,
+   "share_pct": 3.08
+  },
+  {
+   "outcome": "composite",
+   "feature": "\ubc30\ub1e8_catheter",
+   "block": "nursing",
+   "mean_abs_shap": 0.1518,
+   "share_pct": 2.65
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uacfc\uac70\ub825_\uace0\ud608\uc554",
+   "block": "nursing",
+   "mean_abs_shap": 0.1482,
+   "share_pct": 2.59
+  },
+  {
+   "outcome": "composite",
+   "feature": "LUC(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1374,
+   "share_pct": 2.4
+  },
+  {
+   "outcome": "composite",
+   "feature": "Monocyte(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1318,
+   "share_pct": 2.3
+  },
+  {
+   "outcome": "composite",
+   "feature": "Monocyte(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1297,
+   "share_pct": 2.27
+  },
+  {
+   "outcome": "composite",
+   "feature": "sbp_FPCA3_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.1283,
+   "share_pct": 2.24
+  },
+  {
+   "outcome": "composite",
+   "feature": "dbp_FPCA3_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.1235,
+   "share_pct": 2.16
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc2e0\uacbd\uacc4_\uc758\uc0ac\uc18c\ud1b5",
+   "block": "nursing",
+   "mean_abs_shap": 0.1229,
+   "share_pct": 2.15
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc601\uc591\uc0c1\ud0dc_\uccb4\uc911\ubcc0\ud654",
+   "block": "nursing",
+   "mean_abs_shap": 0.1006,
+   "share_pct": 1.76
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uacfc\uac70\ub825_\uacb0\ud575",
+   "block": "nursing",
+   "mean_abs_shap": 0.0901,
+   "share_pct": 1.57
+  },
+  {
+   "outcome": "composite",
+   "feature": "sbp_FPCA1_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0893,
+   "share_pct": 1.56
+  },
+  {
+   "outcome": "composite",
+   "feature": "respiration_FPCA2_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0889,
+   "share_pct": 1.55
+  },
+  {
+   "outcome": "composite",
+   "feature": "temperature_FPCA1_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0845,
+   "share_pct": 1.48
+  },
+  {
+   "outcome": "composite",
+   "feature": "pulse_FPCA1_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0822,
+   "share_pct": 1.44
+  },
+  {
+   "outcome": "composite",
+   "feature": "respiration_FPCA1_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0759,
+   "share_pct": 1.33
+  },
+  {
+   "outcome": "composite",
+   "feature": "dbp_FPCA2_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.074,
+   "share_pct": 1.29
+  },
+  {
+   "outcome": "composite",
+   "feature": "temperature_FPCA1_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.074,
+   "share_pct": 1.29
+  },
+  {
+   "outcome": "composite",
+   "feature": "sbp_FPCA2_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0663,
+   "share_pct": 1.16
+  },
+  {
+   "outcome": "composite",
+   "feature": "temperature_FPCA3_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0647,
+   "share_pct": 1.13
+  },
+  {
+   "outcome": "composite",
+   "feature": "respiration_FPCA3_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0594,
+   "share_pct": 1.04
+  },
+  {
+   "outcome": "composite",
+   "feature": "pulse_FPCA2_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0585,
+   "share_pct": 1.02
+  },
+  {
+   "outcome": "composite",
+   "feature": "Delta neutrophil 1[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0538,
+   "share_pct": 0.94
+  },
+  {
+   "outcome": "composite",
+   "feature": "Lymphocyte(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0521,
+   "share_pct": 0.91
+  },
+  {
+   "outcome": "composite",
+   "feature": "respiration_FPCA2_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0462,
+   "share_pct": 0.81
+  },
+  {
+   "outcome": "composite",
+   "feature": "dbp_FPCA1_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0455,
+   "share_pct": 0.8
+  },
+  {
+   "outcome": "composite",
+   "feature": "sbp_FPCA2_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0452,
+   "share_pct": 0.79
+  },
+  {
+   "outcome": "composite",
+   "feature": "dbp_FPCA3_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0452,
+   "share_pct": 0.79
+  },
+  {
+   "outcome": "composite",
+   "feature": "Eosinophil(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0442,
+   "share_pct": 0.77
+  },
+  {
+   "outcome": "composite",
+   "feature": "MPV[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0427,
+   "share_pct": 0.75
+  },
+  {
+   "outcome": "composite",
+   "feature": "temperature_FPCA3_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0413,
+   "share_pct": 0.72
+  },
+  {
+   "outcome": "composite",
+   "feature": "LUC(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0399,
+   "share_pct": 0.7
+  },
+  {
+   "outcome": "composite",
+   "feature": "Age",
+   "block": "demographics",
+   "mean_abs_shap": 0.0393,
+   "share_pct": 0.69
+  },
+  {
+   "outcome": "composite",
+   "feature": "CRP (C-Reactive Protein)[Serum]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0388,
+   "share_pct": 0.68
+  },
+  {
+   "outcome": "composite",
+   "feature": "RBC COUNT[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0385,
+   "share_pct": 0.67
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uacfc\uac70\ub825_\ub2f9\ub1e8",
+   "block": "nursing",
+   "mean_abs_shap": 0.0339,
+   "share_pct": 0.59
+  },
+  {
+   "outcome": "composite",
+   "feature": "temperature_FPCA2_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0324,
+   "share_pct": 0.57
+  },
+  {
+   "outcome": "composite",
+   "feature": "MCV[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0328,
+   "share_pct": 0.57
+  },
+  {
+   "outcome": "composite",
+   "feature": "pulse_FPCA3_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0306,
+   "share_pct": 0.54
+  },
+  {
+   "outcome": "composite",
+   "feature": "Hemoglobin[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0298,
+   "share_pct": 0.52
+  },
+  {
+   "outcome": "composite",
+   "feature": "Basophil(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0294,
+   "share_pct": 0.51
+  },
+  {
+   "outcome": "composite",
+   "feature": "WBC COUNT[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0292,
+   "share_pct": 0.51
+  },
+  {
+   "outcome": "composite",
+   "feature": "Delta neutrophil 2[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0251,
+   "share_pct": 0.44
+  },
+  {
+   "outcome": "composite",
+   "feature": "pulse_FPCA3_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0248,
+   "share_pct": 0.43
+  },
+  {
+   "outcome": "composite",
+   "feature": "sbp_FPCA3_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0237,
+   "share_pct": 0.41
+  },
+  {
+   "outcome": "composite",
+   "feature": "\ud22c\uc57d\uac1c\uc218",
+   "block": "nursing",
+   "mean_abs_shap": 0.0222,
+   "share_pct": 0.39
+  },
+  {
+   "outcome": "composite",
+   "feature": "pulse_FPCA2_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.021,
+   "share_pct": 0.37
+  },
+  {
+   "outcome": "composite",
+   "feature": "RDW[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0209,
+   "share_pct": 0.37
+  },
+  {
+   "outcome": "composite",
+   "feature": "Eosinophil(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0202,
+   "share_pct": 0.35
+  },
+  {
+   "outcome": "composite",
+   "feature": "Basophil(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0197,
+   "share_pct": 0.34
+  },
+  {
+   "outcome": "composite",
+   "feature": "temperature_FPCA2_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0191,
+   "share_pct": 0.33
+  },
+  {
+   "outcome": "composite",
+   "feature": "Hct[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.019,
+   "share_pct": 0.33
+  },
+  {
+   "outcome": "composite",
+   "feature": "respiration_FPCA3_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0175,
+   "share_pct": 0.31
+  },
+  {
+   "outcome": "composite",
+   "feature": "MCHC[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0166,
+   "share_pct": 0.29
+  },
+  {
+   "outcome": "composite",
+   "feature": "dbp_FPCA2_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.016,
+   "share_pct": 0.28
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc2e0\uacbd\uacc4_\uc815\uc11c",
+   "block": "nursing",
+   "mean_abs_shap": 0.0122,
+   "share_pct": 0.21
+  },
+  {
+   "outcome": "composite",
+   "feature": "MCH[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0082,
+   "share_pct": 0.14
+  },
+  {
+   "outcome": "composite",
+   "feature": "Sex",
+   "block": "demographics",
+   "mean_abs_shap": 0.0077,
+   "share_pct": 0.13
+  },
+  {
+   "outcome": "composite",
+   "feature": "\ud53c\ubd80_\uc0c1\ucc98",
+   "block": "nursing",
+   "mean_abs_shap": 0.0076,
+   "share_pct": 0.13
+  },
+  {
+   "outcome": "composite",
+   "feature": "ADL_\ub099\uc0c1",
+   "block": "nursing",
+   "mean_abs_shap": 0.0043,
+   "share_pct": 0.08
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc6b4\ub3d9",
+   "block": "nursing",
+   "mean_abs_shap": 0.004,
+   "share_pct": 0.07
+  },
+  {
+   "outcome": "composite",
+   "feature": "CRP (high-sensitivity)[Serum]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0025,
+   "share_pct": 0.04
+  },
+  {
+   "outcome": "composite",
+   "feature": "\ud638\ud761\uae30\uacc4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0022,
+   "share_pct": 0.04
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc601\uc591\uc0c1\ud0dc_\uccb4\uc911\ubcc0\ud6543\uac1c\uc6d4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0025,
+   "share_pct": 0.04
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uacfc\uac70\ub825_\uc554",
+   "block": "nursing",
+   "mean_abs_shap": 0.0019,
+   "share_pct": 0.03
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc18c\ud654\uae30\uacc4",
+   "block": "nursing",
+   "mean_abs_shap": 0.001,
+   "share_pct": 0.02
+  },
+  {
+   "outcome": "composite",
+   "feature": "pulse_FPCA1_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "pulse_FPCA2_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "pulse_FPCA3_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "sbp_FPCA1_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "sbp_FPCA2_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "sbp_FPCA3_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "dbp_FPCA1_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "dbp_FPCA2_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "dbp_FPCA3_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "temperature_FPCA1_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "temperature_FPCA2_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "temperature_FPCA3_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "respiration_FPCA1_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "respiration_FPCA2_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "respiration_FPCA3_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "PDW(fL)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "PLT Count[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "nRBC(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc2e0\uacbd\uacc4_\uc9c0\ub0a8\ub825",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\ud761\uc5f0\ub825",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\ud1b5\uc99d",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\ubc30\ubcc0\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc21c\ud658\uae30\uacc4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "Weakness ",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\ubc30\ub1e8\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc2e0\uacbd\uacc4_\ub9c8\ube44",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc74c\uc8fc\ub825",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\ubcf4\ud638\uc790",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc2dc\ub825\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uae30\ub2a5\ud3c9\uac00",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc21c\ud658\uae30\uacc4_\ubd80\uc885",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "Feeding tube",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "ADL",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uacfc\uac70\ub825_\uac04\uc5fc",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc601\uc591\uc0c1\ud0dc_\uccb4\uc911\ubcc0\ud6541\uac1c\uc6d4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uccad\ub825\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uacb0\ud63c\uc0c1\ud0dc",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "ADL_\ubcf4\uc870\uae30",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc218\uba74\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc785\uc6d0 \ubc0f \uc218\uc220",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "composite",
+   "feature": "\uc18c\ud658\uae30\uacc4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "sbp_FPCA1_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.6616,
+   "share_pct": 10.66
+  },
+  {
+   "outcome": "shock",
+   "feature": "pulse_FPCA1_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.447,
+   "share_pct": 7.2
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uacfc\uac70\ub825_\uace0\ud608\uc554",
+   "block": "nursing",
+   "mean_abs_shap": 0.4089,
+   "share_pct": 6.59
+  },
+  {
+   "outcome": "shock",
+   "feature": "Neutrophil(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.3397,
+   "share_pct": 5.47
+  },
+  {
+   "outcome": "shock",
+   "feature": "Lymphocyte(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.3122,
+   "share_pct": 5.03
+  },
+  {
+   "outcome": "shock",
+   "feature": "respiration_FPCA2_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.251,
+   "share_pct": 4.05
+  },
+  {
+   "outcome": "shock",
+   "feature": "dbp_FPCA3_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.2299,
+   "share_pct": 3.71
+  },
+  {
+   "outcome": "shock",
+   "feature": "LUC(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1454,
+   "share_pct": 2.34
+  },
+  {
+   "outcome": "shock",
+   "feature": "temperature_FPCA1_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.1368,
+   "share_pct": 2.21
+  },
+  {
+   "outcome": "shock",
+   "feature": "dbp_FPCA1_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.1319,
+   "share_pct": 2.13
+  },
+  {
+   "outcome": "shock",
+   "feature": "Monocyte(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1266,
+   "share_pct": 2.04
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc601\uc591\uc0c1\ud0dc_\uccb4\uc911\ubcc0\ud654",
+   "block": "nursing",
+   "mean_abs_shap": 0.117,
+   "share_pct": 1.89
+  },
+  {
+   "outcome": "shock",
+   "feature": "Lymphocyte(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1061,
+   "share_pct": 1.71
+  },
+  {
+   "outcome": "shock",
+   "feature": "respiration_FPCA1_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.103,
+   "share_pct": 1.66
+  },
+  {
+   "outcome": "shock",
+   "feature": "Polymorphonuclear leukocytes[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.1023,
+   "share_pct": 1.65
+  },
+  {
+   "outcome": "shock",
+   "feature": "MPV[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0993,
+   "share_pct": 1.6
+  },
+  {
+   "outcome": "shock",
+   "feature": "WBC COUNT[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0881,
+   "share_pct": 1.42
+  },
+  {
+   "outcome": "shock",
+   "feature": "respiration_FPCA3_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0843,
+   "share_pct": 1.36
+  },
+  {
+   "outcome": "shock",
+   "feature": "Age",
+   "block": "demographics",
+   "mean_abs_shap": 0.0836,
+   "share_pct": 1.35
+  },
+  {
+   "outcome": "shock",
+   "feature": "Sex",
+   "block": "demographics",
+   "mean_abs_shap": 0.0832,
+   "share_pct": 1.34
+  },
+  {
+   "outcome": "shock",
+   "feature": "RBC COUNT[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0825,
+   "share_pct": 1.33
+  },
+  {
+   "outcome": "shock",
+   "feature": "sbp_FPCA2_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0806,
+   "share_pct": 1.3
+  },
+  {
+   "outcome": "shock",
+   "feature": "\ubc30\ub1e8\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0757,
+   "share_pct": 1.22
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc2e0\uacbd\uacc4_\uc758\uc0ac\uc18c\ud1b5",
+   "block": "nursing",
+   "mean_abs_shap": 0.0757,
+   "share_pct": 1.22
+  },
+  {
+   "outcome": "shock",
+   "feature": "Eosinophil(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0746,
+   "share_pct": 1.2
+  },
+  {
+   "outcome": "shock",
+   "feature": "Basophil(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0739,
+   "share_pct": 1.19
+  },
+  {
+   "outcome": "shock",
+   "feature": "Hct[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0732,
+   "share_pct": 1.18
+  },
+  {
+   "outcome": "shock",
+   "feature": "sbp_FPCA3_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0727,
+   "share_pct": 1.17
+  },
+  {
+   "outcome": "shock",
+   "feature": "pulse_FPCA2_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0656,
+   "share_pct": 1.06
+  },
+  {
+   "outcome": "shock",
+   "feature": "LUC(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0653,
+   "share_pct": 1.05
+  },
+  {
+   "outcome": "shock",
+   "feature": "pulse_FPCA3_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0632,
+   "share_pct": 1.02
+  },
+  {
+   "outcome": "shock",
+   "feature": "CRP (C-Reactive Protein)[Serum]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0623,
+   "share_pct": 1.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "Monocyte(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0616,
+   "share_pct": 0.99
+  },
+  {
+   "outcome": "shock",
+   "feature": "dbp_FPCA2_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0568,
+   "share_pct": 0.92
+  },
+  {
+   "outcome": "shock",
+   "feature": "MCHC[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.057,
+   "share_pct": 0.92
+  },
+  {
+   "outcome": "shock",
+   "feature": "temperature_FPCA2_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0562,
+   "share_pct": 0.91
+  },
+  {
+   "outcome": "shock",
+   "feature": "Delta neutrophil 1[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0565,
+   "share_pct": 0.91
+  },
+  {
+   "outcome": "shock",
+   "feature": "\ubc30\ub1e8_catheter",
+   "block": "nursing",
+   "mean_abs_shap": 0.0547,
+   "share_pct": 0.88
+  },
+  {
+   "outcome": "shock",
+   "feature": "respiration_FPCA2_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.053,
+   "share_pct": 0.85
+  },
+  {
+   "outcome": "shock",
+   "feature": "PDW(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0513,
+   "share_pct": 0.83
+  },
+  {
+   "outcome": "shock",
+   "feature": "Hemoglobin[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0474,
+   "share_pct": 0.76
+  },
+  {
+   "outcome": "shock",
+   "feature": "sbp_FPCA2_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0455,
+   "share_pct": 0.73
+  },
+  {
+   "outcome": "shock",
+   "feature": "Neutrophil(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0428,
+   "share_pct": 0.69
+  },
+  {
+   "outcome": "shock",
+   "feature": "MCV[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0413,
+   "share_pct": 0.67
+  },
+  {
+   "outcome": "shock",
+   "feature": "temperature_FPCA1_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0394,
+   "share_pct": 0.64
+  },
+  {
+   "outcome": "shock",
+   "feature": "pulse_FPCA3_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0393,
+   "share_pct": 0.63
+  },
+  {
+   "outcome": "shock",
+   "feature": "pulse_FPCA1_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0388,
+   "share_pct": 0.63
+  },
+  {
+   "outcome": "shock",
+   "feature": "respiration_FPCA1_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0371,
+   "share_pct": 0.6
+  },
+  {
+   "outcome": "shock",
+   "feature": "temperature_FPCA2_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0364,
+   "share_pct": 0.59
+  },
+  {
+   "outcome": "shock",
+   "feature": "temperature_FPCA3_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0367,
+   "share_pct": 0.59
+  },
+  {
+   "outcome": "shock",
+   "feature": "respiration_FPCA3_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0353,
+   "share_pct": 0.57
+  },
+  {
+   "outcome": "shock",
+   "feature": "dbp_FPCA3_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0325,
+   "share_pct": 0.52
+  },
+  {
+   "outcome": "shock",
+   "feature": "sbp_FPCA1_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0303,
+   "share_pct": 0.49
+  },
+  {
+   "outcome": "shock",
+   "feature": "dbp_FPCA2_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0267,
+   "share_pct": 0.43
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uacfc\uac70\ub825_\uacb0\ud575",
+   "block": "nursing",
+   "mean_abs_shap": 0.0265,
+   "share_pct": 0.43
+  },
+  {
+   "outcome": "shock",
+   "feature": "pulse_FPCA2_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0241,
+   "share_pct": 0.39
+  },
+  {
+   "outcome": "shock",
+   "feature": "MCH[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0241,
+   "share_pct": 0.39
+  },
+  {
+   "outcome": "shock",
+   "feature": "Basophil(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0236,
+   "share_pct": 0.38
+  },
+  {
+   "outcome": "shock",
+   "feature": "RDW[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0228,
+   "share_pct": 0.37
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uacfc\uac70\ub825_\uc554",
+   "block": "nursing",
+   "mean_abs_shap": 0.0202,
+   "share_pct": 0.33
+  },
+  {
+   "outcome": "shock",
+   "feature": "temperature_FPCA3_current",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0196,
+   "share_pct": 0.32
+  },
+  {
+   "outcome": "shock",
+   "feature": "\ud638\ud761\uae30\uacc4",
+   "block": "nursing",
+   "mean_abs_shap": 0.02,
+   "share_pct": 0.32
+  },
+  {
+   "outcome": "shock",
+   "feature": "Delta neutrophil 2[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0157,
+   "share_pct": 0.25
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc2e0\uacbd\uacc4_\uc815\uc11c",
+   "block": "nursing",
+   "mean_abs_shap": 0.0152,
+   "share_pct": 0.24
+  },
+  {
+   "outcome": "shock",
+   "feature": "sbp_FPCA3_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0138,
+   "share_pct": 0.22
+  },
+  {
+   "outcome": "shock",
+   "feature": "\ud22c\uc57d\uac1c\uc218",
+   "block": "nursing",
+   "mean_abs_shap": 0.0125,
+   "share_pct": 0.2
+  },
+  {
+   "outcome": "shock",
+   "feature": "dbp_FPCA1_slope_from_first_obs",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0117,
+   "share_pct": 0.19
+  },
+  {
+   "outcome": "shock",
+   "feature": "Eosinophil(#)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0115,
+   "share_pct": 0.19
+  },
+  {
+   "outcome": "shock",
+   "feature": "Thrombotic microangiopathy score[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0098,
+   "share_pct": 0.16
+  },
+  {
+   "outcome": "shock",
+   "feature": "\ud53c\ubd80_\uc0c1\ucc98",
+   "block": "nursing",
+   "mean_abs_shap": 0.0066,
+   "share_pct": 0.11
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uae30\ub2a5\ud3c9\uac00",
+   "block": "nursing",
+   "mean_abs_shap": 0.0056,
+   "share_pct": 0.09
+  },
+  {
+   "outcome": "shock",
+   "feature": "ADL_\ub099\uc0c1",
+   "block": "nursing",
+   "mean_abs_shap": 0.0055,
+   "share_pct": 0.09
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc601\uc591\uc0c1\ud0dc_\uccb4\uc911\ubcc0\ud6543\uac1c\uc6d4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0036,
+   "share_pct": 0.06
+  },
+  {
+   "outcome": "shock",
+   "feature": "Weakness ",
+   "block": "nursing",
+   "mean_abs_shap": 0.0031,
+   "share_pct": 0.05
+  },
+  {
+   "outcome": "shock",
+   "feature": "CRP (high-sensitivity)[Serum]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0026,
+   "share_pct": 0.04
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uacfc\uac70\ub825_\ub2f9\ub1e8",
+   "block": "nursing",
+   "mean_abs_shap": 0.0022,
+   "share_pct": 0.04
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc21c\ud658\uae30\uacc4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0019,
+   "share_pct": 0.03
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc601\uc591\uc0c1\ud0dc_\uccb4\uc911\ubcc0\ud6541\uac1c\uc6d4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0018,
+   "share_pct": 0.03
+  },
+  {
+   "outcome": "shock",
+   "feature": "pulse_FPCA1_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "pulse_FPCA2_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "pulse_FPCA3_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "sbp_FPCA1_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "sbp_FPCA2_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "sbp_FPCA3_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "dbp_FPCA1_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "dbp_FPCA2_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "dbp_FPCA3_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "temperature_FPCA1_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "temperature_FPCA2_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "temperature_FPCA3_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "respiration_FPCA1_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "respiration_FPCA2_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "respiration_FPCA3_cummean",
+   "block": "vital trajectory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "PDW(fL)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "PLT Count[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "nRBC(%)[Whole blood]",
+   "block": "laboratory",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc2e0\uacbd\uacc4_\uc9c0\ub0a8\ub825",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\ud761\uc5f0\ub825",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\ud1b5\uc99d",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\ubc30\ubcc0\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc18c\ud654\uae30\uacc4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc2e0\uacbd\uacc4_\ub9c8\ube44",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc74c\uc8fc\ub825",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\ubcf4\ud638\uc790",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc2dc\ub825\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc6b4\ub3d9",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc21c\ud658\uae30\uacc4_\ubd80\uc885",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "Feeding tube",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "ADL",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uacfc\uac70\ub825_\uac04\uc5fc",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uccad\ub825\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uacb0\ud63c\uc0c1\ud0dc",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "ADL_\ubcf4\uc870\uae30",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc218\uba74\uc7a5\uc560",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc785\uc6d0 \ubc0f \uc218\uc220",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  },
+  {
+   "outcome": "shock",
+   "feature": "\uc18c\ud658\uae30\uacc4",
+   "block": "nursing",
+   "mean_abs_shap": 0.0,
+   "share_pct": 0.0
+  }
+ ],
+ "dca": [
+  {
+   "outcome": "AKI",
+   "pt": 0.02,
+   "prev": 0.025,
+   "NB_raw": 0.0118,
+   "NB_platt": 0.0119,
+   "NB_iso": 0.0107,
+   "NB_treat_all": 0.0051
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.04,
+   "prev": 0.025,
+   "NB_raw": 0.0036,
+   "NB_platt": 0.0066,
+   "NB_iso": 0.007,
+   "NB_treat_all": -0.0157
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.06,
+   "prev": 0.025,
+   "NB_raw": -0.0024,
+   "NB_platt": 0.0022,
+   "NB_iso": 0.0022,
+   "NB_treat_all": -0.0373
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.08,
+   "prev": 0.025,
+   "NB_raw": -0.0063,
+   "NB_platt": -0.0001,
+   "NB_iso": 0.0019,
+   "NB_treat_all": -0.0598
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.1,
+   "prev": 0.025,
+   "NB_raw": -0.0096,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.0834
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.12,
+   "prev": 0.025,
+   "NB_raw": -0.0134,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.108
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.14,
+   "prev": 0.025,
+   "NB_raw": -0.0166,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.1338
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.16,
+   "prev": 0.025,
+   "NB_raw": -0.016,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.1607
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.18,
+   "prev": 0.025,
+   "NB_raw": -0.0177,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.1891
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.2,
+   "prev": 0.025,
+   "NB_raw": -0.0203,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.2188
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.22,
+   "prev": 0.025,
+   "NB_raw": -0.0233,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.25
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.24,
+   "prev": 0.025,
+   "NB_raw": -0.0271,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.2829
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.26,
+   "prev": 0.025,
+   "NB_raw": -0.0296,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.3176
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.28,
+   "prev": 0.025,
+   "NB_raw": -0.0326,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.3542
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.3,
+   "prev": 0.025,
+   "NB_raw": -0.0336,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.3929
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.32,
+   "prev": 0.025,
+   "NB_raw": -0.0292,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.4339
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.34,
+   "prev": 0.025,
+   "NB_raw": -0.0301,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.4773
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.36,
+   "prev": 0.025,
+   "NB_raw": -0.0248,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.5235
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.38,
+   "prev": 0.025,
+   "NB_raw": -0.025,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.5726
+  },
+  {
+   "outcome": "AKI",
+   "pt": 0.4,
+   "prev": 0.025,
+   "NB_raw": -0.0252,
+   "NB_platt": 0.0,
+   "NB_iso": 0.0,
+   "NB_treat_all": -0.625
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.02,
+   "prev": 0.1282,
+   "NB_raw": 0.1116,
+   "NB_platt": 0.1105,
+   "NB_iso": 0.1116,
+   "NB_treat_all": 0.1104
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.04,
+   "prev": 0.1282,
+   "NB_raw": 0.0939,
+   "NB_platt": 0.0933,
+   "NB_iso": 0.0934,
+   "NB_treat_all": 0.0919
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.06,
+   "prev": 0.1282,
+   "NB_raw": 0.0793,
+   "NB_platt": 0.0823,
+   "NB_iso": 0.0811,
+   "NB_treat_all": 0.0726
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.08,
+   "prev": 0.1282,
+   "NB_raw": 0.0643,
+   "NB_platt": 0.0702,
+   "NB_iso": 0.0702,
+   "NB_treat_all": 0.0524
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.1,
+   "prev": 0.1282,
+   "NB_raw": 0.0527,
+   "NB_platt": 0.0615,
+   "NB_iso": 0.0662,
+   "NB_treat_all": 0.0313
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.12,
+   "prev": 0.1282,
+   "NB_raw": 0.0399,
+   "NB_platt": 0.0577,
+   "NB_iso": 0.0523,
+   "NB_treat_all": 0.0093
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.14,
+   "prev": 0.1282,
+   "NB_raw": 0.0304,
+   "NB_platt": 0.0452,
+   "NB_iso": 0.0455,
+   "NB_treat_all": -0.0137
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.16,
+   "prev": 0.1282,
+   "NB_raw": 0.0173,
+   "NB_platt": 0.0384,
+   "NB_iso": 0.0319,
+   "NB_treat_all": -0.0379
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.18,
+   "prev": 0.1282,
+   "NB_raw": 0.0079,
+   "NB_platt": 0.0302,
+   "NB_iso": 0.0267,
+   "NB_treat_all": -0.0632
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.2,
+   "prev": 0.1282,
+   "NB_raw": -0.0014,
+   "NB_platt": 0.0207,
+   "NB_iso": 0.0285,
+   "NB_treat_all": -0.0897
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.22,
+   "prev": 0.1282,
+   "NB_raw": -0.016,
+   "NB_platt": 0.0236,
+   "NB_iso": 0.025,
+   "NB_treat_all": -0.1177
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.24,
+   "prev": 0.1282,
+   "NB_raw": -0.0237,
+   "NB_platt": 0.022,
+   "NB_iso": 0.0212,
+   "NB_treat_all": -0.1471
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.26,
+   "prev": 0.1282,
+   "NB_raw": -0.0309,
+   "NB_platt": 0.0189,
+   "NB_iso": 0.0181,
+   "NB_treat_all": -0.1781
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.28,
+   "prev": 0.1282,
+   "NB_raw": -0.0378,
+   "NB_platt": 0.0161,
+   "NB_iso": 0.0111,
+   "NB_treat_all": -0.2108
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.3,
+   "prev": 0.1282,
+   "NB_raw": -0.0311,
+   "NB_platt": 0.011,
+   "NB_iso": 0.0087,
+   "NB_treat_all": -0.2454
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.32,
+   "prev": 0.1282,
+   "NB_raw": -0.0376,
+   "NB_platt": 0.0085,
+   "NB_iso": 0.006,
+   "NB_treat_all": -0.2821
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.34,
+   "prev": 0.1282,
+   "NB_raw": -0.0464,
+   "NB_platt": 0.0047,
+   "NB_iso": 0.0034,
+   "NB_treat_all": -0.3209
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.36,
+   "prev": 0.1282,
+   "NB_raw": -0.0621,
+   "NB_platt": 0.0016,
+   "NB_iso": 0.0007,
+   "NB_treat_all": -0.3622
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.38,
+   "prev": 0.1282,
+   "NB_raw": -0.072,
+   "NB_platt": 0.0001,
+   "NB_iso": -0.0017,
+   "NB_treat_all": -0.4061
+  },
+  {
+   "outcome": "Septic shock",
+   "pt": 0.4,
+   "prev": 0.1282,
+   "NB_raw": -0.0731,
+   "NB_platt": -0.0047,
+   "NB_iso": -0.0047,
+   "NB_treat_all": -0.453
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.02,
+   "prev": 0.1237,
+   "NB_raw": 0.1058,
+   "NB_platt": 0.1068,
+   "NB_iso": 0.1089,
+   "NB_treat_all": 0.1058
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.04,
+   "prev": 0.1237,
+   "NB_raw": 0.0874,
+   "NB_platt": 0.0947,
+   "NB_iso": 0.0875,
+   "NB_treat_all": 0.0871
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.06,
+   "prev": 0.1237,
+   "NB_raw": 0.069,
+   "NB_platt": 0.0783,
+   "NB_iso": 0.0787,
+   "NB_treat_all": 0.0677
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.08,
+   "prev": 0.1237,
+   "NB_raw": 0.0504,
+   "NB_platt": 0.0658,
+   "NB_iso": 0.0687,
+   "NB_treat_all": 0.0475
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.1,
+   "prev": 0.1237,
+   "NB_raw": 0.0324,
+   "NB_platt": 0.0622,
+   "NB_iso": 0.0582,
+   "NB_treat_all": 0.0263
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.12,
+   "prev": 0.1237,
+   "NB_raw": 0.0178,
+   "NB_platt": 0.0562,
+   "NB_iso": 0.0466,
+   "NB_treat_all": 0.0042
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.14,
+   "prev": 0.1237,
+   "NB_raw": 0.0025,
+   "NB_platt": 0.0392,
+   "NB_iso": 0.0364,
+   "NB_treat_all": -0.019
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.16,
+   "prev": 0.1237,
+   "NB_raw": -0.0123,
+   "NB_platt": 0.0358,
+   "NB_iso": 0.0283,
+   "NB_treat_all": -0.0433
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.18,
+   "prev": 0.1237,
+   "NB_raw": -0.0249,
+   "NB_platt": 0.0309,
+   "NB_iso": 0.0259,
+   "NB_treat_all": -0.0687
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.2,
+   "prev": 0.1237,
+   "NB_raw": -0.0392,
+   "NB_platt": 0.0255,
+   "NB_iso": 0.0234,
+   "NB_treat_all": -0.0954
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.22,
+   "prev": 0.1237,
+   "NB_raw": -0.0546,
+   "NB_platt": 0.0187,
+   "NB_iso": 0.0207,
+   "NB_treat_all": -0.1235
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.24,
+   "prev": 0.1237,
+   "NB_raw": -0.0694,
+   "NB_platt": 0.0127,
+   "NB_iso": -0.0001,
+   "NB_treat_all": -0.1531
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.26,
+   "prev": 0.1237,
+   "NB_raw": -0.0842,
+   "NB_platt": 0.0074,
+   "NB_iso": -0.0014,
+   "NB_treat_all": -0.1842
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.28,
+   "prev": 0.1237,
+   "NB_raw": -0.08,
+   "NB_platt": -0.0001,
+   "NB_iso": -0.0028,
+   "NB_treat_all": -0.2171
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.3,
+   "prev": 0.1237,
+   "NB_raw": -0.0911,
+   "NB_platt": -0.0046,
+   "NB_iso": -0.0038,
+   "NB_treat_all": -0.2519
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.32,
+   "prev": 0.1237,
+   "NB_raw": -0.0995,
+   "NB_platt": -0.0046,
+   "NB_iso": -0.0054,
+   "NB_treat_all": -0.2887
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.34,
+   "prev": 0.1237,
+   "NB_raw": -0.1167,
+   "NB_platt": -0.0049,
+   "NB_iso": -0.0047,
+   "NB_treat_all": -0.3278
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.36,
+   "prev": 0.1237,
+   "NB_raw": -0.1306,
+   "NB_platt": -0.0079,
+   "NB_iso": -0.0058,
+   "NB_treat_all": -0.3693
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.38,
+   "prev": 0.1237,
+   "NB_raw": -0.1412,
+   "NB_platt": -0.0083,
+   "NB_iso": -0.007,
+   "NB_treat_all": -0.4135
+  },
+  {
+   "outcome": "Composite",
+   "pt": 0.4,
+   "prev": 0.1237,
+   "NB_raw": -0.1168,
+   "NB_platt": -0.0061,
+   "NB_iso": -0.0018,
+   "NB_treat_all": -0.4606
+  }
+ ],
+ "censoring": [
+  {
+   "outcome": "shock",
+   "person_days_before": 5033,
+   "person_days_after": 3431,
+   "person_days_censored": 1602,
+   "pct_censored": 31.8,
+   "patients_before": 329,
+   "patients_after": 324,
+   "patients_lost": 5
+  },
+  {
+   "outcome": "aki",
+   "person_days_before": 10032,
+   "person_days_after": 5714,
+   "person_days_censored": 4318,
+   "pct_censored": 43.0,
+   "patients_before": 397,
+   "patients_after": 371,
+   "patients_lost": 26
+  },
+  {
+   "outcome": "composite",
+   "person_days_before": 4566,
+   "person_days_after": 3144,
+   "person_days_censored": 1422,
+   "pct_censored": 31.1,
+   "patients_before": 296,
+   "patients_after": 292,
+   "patients_lost": 4
+  }
+ ],
+ "table2": [
+  {
+   "Outcome": "aki",
+   "Config": "Summary/Logistic",
+   "AUROC": 0.767,
+   "AUROC_lo": 0.659,
+   "AUROC_hi": 0.863,
+   "AUPRC": 0.078,
+   "Bal_acc": 0.563,
+   "Recall": 1.0,
+   "Precision": 0.028,
+   "F1": 0.055,
+   "Brier": 0.179,
+   "NB10": -0.07,
+   "AUPRC_ci": 0.078,
+   "AUPRC_lo": 0.036,
+   "AUPRC_hi": 0.197,
+   "Brier_ci": 0.179,
+   "Brier_lo": 0.142,
+   "Brier_hi": 0.218
+  },
+  {
+   "Outcome": "aki",
+   "Config": "Summary/XGBoost",
+   "AUROC": 0.772,
+   "AUROC_lo": 0.672,
+   "AUROC_hi": 0.877,
+   "AUPRC": 0.088,
+   "Bal_acc": 0.697,
+   "Recall": 0.628,
+   "Precision": 0.064,
+   "F1": 0.117,
+   "Brier": 0.041,
+   "NB10": -0.01,
+   "AUPRC_ci": 0.088,
+   "AUPRC_lo": 0.036,
+   "AUPRC_hi": 0.271,
+   "Brier_ci": 0.041,
+   "Brier_lo": 0.029,
+   "Brier_hi": 0.055
+  },
+  {
+   "Outcome": "aki",
+   "Config": "Trajectory/Logistic",
+   "AUROC": 0.641,
+   "AUROC_lo": 0.49,
+   "AUROC_hi": 0.774,
+   "AUPRC": 0.056,
+   "Bal_acc": 0.542,
+   "Recall": 0.953,
+   "Precision": 0.027,
+   "F1": 0.053,
+   "Brier": 0.198,
+   "NB10": -0.07,
+   "AUPRC_ci": 0.056,
+   "AUPRC_lo": 0.024,
+   "AUPRC_hi": 0.136,
+   "Brier_ci": 0.198,
+   "Brier_lo": 0.163,
+   "Brier_hi": 0.233
+  },
+  {
+   "Outcome": "aki",
+   "Config": "Trajectory/XGBoost",
+   "AUROC": 0.672,
+   "AUROC_lo": 0.545,
+   "AUROC_hi": 0.792,
+   "AUPRC": 0.052,
+   "Bal_acc": 0.599,
+   "Recall": 0.395,
+   "Precision": 0.049,
+   "F1": 0.087,
+   "Brier": 0.039,
+   "NB10": -0.012,
+   "AUPRC_ci": 0.052,
+   "AUPRC_lo": 0.025,
+   "AUPRC_hi": 0.133,
+   "Brier_ci": 0.039,
+   "Brier_lo": 0.027,
+   "Brier_hi": 0.054
+  },
+  {
+   "Outcome": "aki",
+   "Config": "Trajectory/LSTM",
+   "AUROC": 0.597,
+   "AUROC_lo": 0.439,
+   "AUROC_hi": 0.732,
+   "AUPRC": 0.108,
+   "Bal_acc": 0.5,
+   "Recall": 1.0,
+   "Precision": 0.025,
+   "F1": 0.049,
+   "Brier": 0.189,
+   "NB10": -0.083,
+   "AUPRC_ci": 0.108,
+   "AUPRC_lo": 0.019,
+   "AUPRC_hi": 0.286,
+   "Brier_ci": 0.189,
+   "Brier_lo": 0.165,
+   "Brier_hi": 0.213
+  },
+  {
+   "Outcome": "shock",
+   "Config": "Summary/Logistic",
+   "AUROC": 0.767,
+   "AUROC_lo": 0.69,
+   "AUROC_hi": 0.839,
+   "AUPRC": 0.325,
+   "Bal_acc": 0.536,
+   "Recall": 1.0,
+   "Precision": 0.137,
+   "F1": 0.241,
+   "Brier": 0.201,
+   "NB10": 0.038,
+   "AUPRC_ci": 0.325,
+   "AUPRC_lo": 0.238,
+   "AUPRC_hi": 0.468,
+   "Brier_ci": 0.201,
+   "Brier_lo": 0.162,
+   "Brier_hi": 0.238
+  },
+  {
+   "Outcome": "shock",
+   "Config": "Summary/XGBoost",
+   "AUROC": 0.768,
+   "AUROC_lo": 0.691,
+   "AUROC_hi": 0.842,
+   "AUPRC": 0.297,
+   "Bal_acc": 0.64,
+   "Recall": 0.948,
+   "Precision": 0.173,
+   "F1": 0.292,
+   "Brier": 0.18,
+   "NB10": 0.057,
+   "AUPRC_ci": 0.297,
+   "AUPRC_lo": 0.202,
+   "AUPRC_hi": 0.469,
+   "Brier_ci": 0.18,
+   "Brier_lo": 0.134,
+   "Brier_hi": 0.229
+  },
+  {
+   "Outcome": "shock",
+   "Config": "Trajectory/Logistic",
+   "AUROC": 0.705,
+   "AUROC_lo": 0.618,
+   "AUROC_hi": 0.785,
+   "AUPRC": 0.251,
+   "Bal_acc": 0.53,
+   "Recall": 0.993,
+   "Precision": 0.135,
+   "F1": 0.238,
+   "Brier": 0.223,
+   "NB10": 0.037,
+   "AUPRC_ci": 0.251,
+   "AUPRC_lo": 0.182,
+   "AUPRC_hi": 0.364,
+   "Brier_ci": 0.223,
+   "Brier_lo": 0.182,
+   "Brier_hi": 0.264
+  },
+  {
+   "Outcome": "shock",
+   "Config": "Trajectory/XGBoost",
+   "AUROC": 0.754,
+   "AUROC_lo": 0.66,
+   "AUROC_hi": 0.84,
+   "AUPRC": 0.302,
+   "Bal_acc": 0.622,
+   "Recall": 0.926,
+   "Precision": 0.166,
+   "F1": 0.282,
+   "Brier": 0.166,
+   "NB10": 0.053,
+   "AUPRC_ci": 0.302,
+   "AUPRC_lo": 0.203,
+   "AUPRC_hi": 0.477,
+   "Brier_ci": 0.166,
+   "Brier_lo": 0.125,
+   "Brier_hi": 0.219
+  },
+  {
+   "Outcome": "shock",
+   "Config": "Trajectory/LSTM",
+   "AUROC": 0.647,
+   "AUROC_lo": 0.566,
+   "AUROC_hi": 0.733,
+   "AUPRC": 0.201,
+   "Bal_acc": 0.5,
+   "Recall": 1.0,
+   "Precision": 0.128,
+   "F1": 0.227,
+   "Brier": 0.229,
+   "NB10": 0.031,
+   "AUPRC_ci": 0.201,
+   "AUPRC_lo": 0.149,
+   "AUPRC_hi": 0.317,
+   "Brier_ci": 0.229,
+   "Brier_lo": 0.206,
+   "Brier_hi": 0.248
+  },
+  {
+   "Outcome": "composite",
+   "Config": "Summary/Logistic",
+   "AUROC": 0.798,
+   "AUROC_lo": 0.707,
+   "AUROC_hi": 0.883,
+   "AUPRC": 0.413,
+   "Bal_acc": 0.546,
+   "Recall": 1.0,
+   "Precision": 0.135,
+   "F1": 0.237,
+   "Brier": 0.18,
+   "NB10": 0.035,
+   "AUPRC_ci": 0.413,
+   "AUPRC_lo": 0.268,
+   "AUPRC_hi": 0.616,
+   "Brier_ci": 0.18,
+   "Brier_lo": 0.132,
+   "Brier_hi": 0.229
+  },
+  {
+   "Outcome": "composite",
+   "Config": "Summary/XGBoost",
+   "AUROC": 0.735,
+   "AUROC_lo": 0.652,
+   "AUROC_hi": 0.829,
+   "AUPRC": 0.311,
+   "Bal_acc": 0.598,
+   "Recall": 0.93,
+   "Precision": 0.152,
+   "F1": 0.261,
+   "Brier": 0.173,
+   "NB10": 0.043,
+   "AUPRC_ci": 0.311,
+   "AUPRC_lo": 0.195,
+   "AUPRC_hi": 0.526,
+   "Brier_ci": 0.173,
+   "Brier_lo": 0.13,
+   "Brier_hi": 0.22
+  },
+  {
+   "Outcome": "composite",
+   "Config": "Trajectory/Logistic",
+   "AUROC": 0.765,
+   "AUROC_lo": 0.672,
+   "AUROC_hi": 0.859,
+   "AUPRC": 0.288,
+   "Bal_acc": 0.531,
+   "Recall": 1.0,
+   "Precision": 0.131,
+   "F1": 0.231,
+   "Brier": 0.178,
+   "NB10": 0.032,
+   "AUPRC_ci": 0.288,
+   "AUPRC_lo": 0.174,
+   "AUPRC_hi": 0.58,
+   "Brier_ci": 0.178,
+   "Brier_lo": 0.127,
+   "Brier_hi": 0.225
+  },
+  {
+   "Outcome": "composite",
+   "Config": "Trajectory/XGBoost",
+   "AUROC": 0.749,
+   "AUROC_lo": 0.658,
+   "AUROC_hi": 0.851,
+   "AUPRC": 0.368,
+   "Bal_acc": 0.583,
+   "Recall": 0.887,
+   "Precision": 0.148,
+   "F1": 0.254,
+   "Brier": 0.144,
+   "NB10": 0.04,
+   "AUPRC_ci": 0.368,
+   "AUPRC_lo": 0.254,
+   "AUPRC_hi": 0.573,
+   "Brier_ci": 0.144,
+   "Brier_lo": 0.102,
+   "Brier_hi": 0.185
+  },
+  {
+   "Outcome": "composite",
+   "Config": "Trajectory/LSTM",
+   "AUROC": 0.69,
+   "AUROC_lo": 0.585,
+   "AUROC_hi": 0.793,
+   "AUPRC": 0.2,
+   "Bal_acc": 0.5,
+   "Recall": 1.0,
+   "Precision": 0.124,
+   "F1": 0.22,
+   "Brier": 0.235,
+   "NB10": 0.026,
+   "AUPRC_ci": 0.2,
+   "AUPRC_lo": 0.127,
+   "AUPRC_hi": 0.324,
+   "Brier_ci": 0.235,
+   "Brier_lo": 0.212,
+   "Brier_hi": 0.257
+  }
+ ],
+ "table4": [
+  {
+   "outcome": "AKI",
+   "fit": "OOF",
+   "cal": "Raw",
+   "AUROC": 0.772,
+   "Brier": 0.041,
+   "cal_slope": 0.528,
+   "cal_intercept": -2.223,
+   "ECE": 0.061,
+   "NB10": -0.01
+  },
+  {
+   "outcome": "AKI",
+   "fit": "OOF",
+   "cal": "Platt",
+   "AUROC": 0.772,
+   "Brier": 0.024,
+   "cal_slope": 2.164,
+   "cal_intercept": 4.009,
+   "ECE": 0.0,
+   "NB10": 0.0
+  },
+  {
+   "outcome": "AKI",
+   "fit": "OOF",
+   "cal": "Isotonic",
+   "AUROC": 0.769,
+   "Brier": 0.024,
+   "cal_slope": 2.19,
+   "cal_intercept": 4.034,
+   "ECE": 0.0,
+   "NB10": 0.0
+  },
+  {
+   "outcome": "Septic shock",
+   "fit": "OOF",
+   "cal": "Raw",
+   "AUROC": 0.754,
+   "Brier": 0.166,
+   "cal_slope": 0.529,
+   "cal_intercept": -1.625,
+   "ECE": 0.191,
+   "NB10": 0.053
+  },
+  {
+   "outcome": "Septic shock",
+   "fit": "OOF",
+   "cal": "Platt",
+   "AUROC": 0.754,
+   "Brier": 0.103,
+   "cal_slope": 0.784,
+   "cal_intercept": -0.424,
+   "ECE": 0.028,
+   "NB10": 0.062
+  },
+  {
+   "outcome": "Septic shock",
+   "fit": "OOF",
+   "cal": "Isotonic",
+   "AUROC": 0.755,
+   "Brier": 0.106,
+   "cal_slope": 0.614,
+   "cal_intercept": -0.72,
+   "ECE": 0.035,
+   "NB10": 0.066
+  },
+  {
+   "outcome": "Composite",
+   "fit": "OOF",
+   "cal": "Raw",
+   "AUROC": 0.765,
+   "Brier": 0.178,
+   "cal_slope": 0.869,
+   "cal_intercept": -1.788,
+   "ECE": 0.26,
+   "NB10": 0.032
+  },
+  {
+   "outcome": "Composite",
+   "fit": "OOF",
+   "cal": "Platt",
+   "AUROC": 0.765,
+   "Brier": 0.099,
+   "cal_slope": 0.989,
+   "cal_intercept": 0.139,
+   "ECE": 0.04,
+   "NB10": 0.062
+  },
+  {
+   "outcome": "Composite",
+   "fit": "OOF",
+   "cal": "Isotonic",
+   "AUROC": 0.746,
+   "Brier": 0.102,
+   "cal_slope": 0.76,
+   "cal_intercept": -0.283,
+   "ECE": 0.037,
+   "NB10": 0.058
+  }
+ ],
+ "uncensored_sensitivity": {
+  "best": {
+   "aki": "Summary/XGBoost",
+   "shock": "Trajectory/XGBoost",
+   "composite": "Trajectory/Logistic"
+  },
+  "cv_oof": {
+   "aki": [
+    [
+     "Summary/XGBoost",
+     0.698
+    ],
+    [
+     "Summary/Logistic",
+     0.678
+    ],
+    [
+     "Trajectory/XGBoost",
+     0.597
+    ],
+    [
+     "Trajectory/Logistic",
+     0.52
+    ],
+    [
+     "Trajectory/LSTM",
+     0.502
+    ]
+   ],
+   "shock": [
+    [
+     "Trajectory/XGBoost",
+     0.839
+    ],
+    [
+     "Summary/XGBoost",
+     0.833
+    ],
+    [
+     "Summary/Logistic",
+     0.808
+    ],
+    [
+     "Trajectory/Logistic",
+     0.804
+    ],
+    [
+     "Trajectory/LSTM",
+     0.729
+    ]
+   ],
+   "composite": [
+    [
+     "Trajectory/Logistic",
+     0.829
+    ],
+    [
+     "Summary/Logistic",
+     0.826
+    ],
+    [
+     "Trajectory/XGBoost",
+     0.801
+    ],
+    [
+     "Summary/XGBoost",
+     0.801
+    ],
+    [
+     "Trajectory/LSTM",
+     0.74
+    ]
+   ]
+  },
+  "table2": [
+   {
+    "Outcome": "aki",
+    "Config": "Summary/Logistic",
+    "AUROC": 0.768,
+    "AUROC_lo": 0.644,
+    "AUROC_hi": 0.877,
+    "AUPRC": 0.053,
+    "Bal_acc": 0.576,
+    "Recall": 0.974,
+    "Precision": 0.015,
+    "F1": 0.03,
+    "Brier": 0.152,
+    "NB10": -0.078,
+    "AUPRC_ci": 0.053,
+    "AUPRC_lo": 0.023,
+    "AUPRC_hi": 0.15,
+    "Brier_ci": 0.152,
+    "Brier_lo": 0.127,
+    "Brier_hi": 0.18
+   },
+   {
+    "Outcome": "aki",
+    "Config": "Summary/XGBoost",
+    "AUROC": 0.761,
+    "AUROC_lo": 0.66,
+    "AUROC_hi": 0.842,
+    "AUPRC": 0.043,
+    "Bal_acc": 0.636,
+    "Recall": 0.462,
+    "Precision": 0.031,
+    "F1": 0.058,
+    "Brier": 0.026,
+    "NB10": -0.015,
+    "AUPRC_ci": 0.043,
+    "AUPRC_lo": 0.018,
+    "AUPRC_hi": 0.123,
+    "Brier_ci": 0.026,
+    "Brier_lo": 0.019,
+    "Brier_hi": 0.035
+   },
+   {
+    "Outcome": "aki",
+    "Config": "Trajectory/Logistic",
+    "AUROC": 0.502,
+    "AUROC_lo": 0.356,
+    "AUROC_hi": 0.644,
+    "AUPRC": 0.015,
+    "Bal_acc": 0.516,
+    "Recall": 0.923,
+    "Precision": 0.014,
+    "F1": 0.027,
+    "Brier": 0.18,
+    "NB10": -0.086,
+    "AUPRC_ci": 0.015,
+    "AUPRC_lo": 0.007,
+    "AUPRC_hi": 0.044,
+    "Brier_ci": 0.18,
+    "Brier_lo": 0.152,
+    "Brier_hi": 0.212
+   },
+   {
+    "Outcome": "aki",
+    "Config": "Trajectory/XGBoost",
+    "AUROC": 0.695,
+    "AUROC_lo": 0.523,
+    "AUROC_hi": 0.833,
+    "AUPRC": 0.03,
+    "Bal_acc": 0.684,
+    "Recall": 0.59,
+    "Precision": 0.034,
+    "F1": 0.064,
+    "Brier": 0.033,
+    "NB10": -0.017,
+    "AUPRC_ci": 0.03,
+    "AUPRC_lo": 0.015,
+    "AUPRC_hi": 0.064,
+    "Brier_ci": 0.033,
+    "Brier_lo": 0.023,
+    "Brier_hi": 0.046
+   },
+   {
+    "Outcome": "aki",
+    "Config": "Trajectory/LSTM",
+    "AUROC": 0.45,
+    "AUROC_lo": 0.316,
+    "AUROC_hi": 0.613,
+    "AUPRC": 0.011,
+    "Bal_acc": 0.526,
+    "Recall": 0.897,
+    "Precision": 0.014,
+    "F1": 0.027,
+    "Brier": 0.167,
+    "NB10": -0.081,
+    "AUPRC_ci": 0.011,
+    "AUPRC_lo": 0.006,
+    "AUPRC_hi": 0.02,
+    "Brier_ci": 0.167,
+    "Brier_lo": 0.132,
+    "Brier_hi": 0.2
+   },
+   {
+    "Outcome": "shock",
+    "Config": "Summary/Logistic",
+    "AUROC": 0.808,
+    "AUROC_lo": 0.744,
+    "AUROC_hi": 0.878,
+    "AUPRC": 0.244,
+    "Bal_acc": 0.557,
+    "Recall": 1.0,
+    "Precision": 0.095,
+    "F1": 0.174,
+    "Brier": 0.196,
+    "NB10": -0.005,
+    "AUPRC_ci": 0.244,
+    "AUPRC_lo": 0.163,
+    "AUPRC_hi": 0.425,
+    "Brier_ci": 0.196,
+    "Brier_lo": 0.143,
+    "Brier_hi": 0.246
+   },
+   {
+    "Outcome": "shock",
+    "Config": "Summary/XGBoost",
+    "AUROC": 0.792,
+    "AUROC_lo": 0.722,
+    "AUROC_hi": 0.863,
+    "AUPRC": 0.254,
+    "Bal_acc": 0.69,
+    "Recall": 0.895,
+    "Precision": 0.139,
+    "F1": 0.241,
+    "Brier": 0.168,
+    "NB10": 0.024,
+    "AUPRC_ci": 0.254,
+    "AUPRC_lo": 0.164,
+    "AUPRC_hi": 0.401,
+    "Brier_ci": 0.168,
+    "Brier_lo": 0.114,
+    "Brier_hi": 0.22
+   },
+   {
+    "Outcome": "shock",
+    "Config": "Trajectory/Logistic",
+    "AUROC": 0.787,
+    "AUROC_lo": 0.712,
+    "AUROC_hi": 0.86,
+    "AUPRC": 0.24,
+    "Bal_acc": 0.579,
+    "Recall": 1.0,
+    "Precision": 0.099,
+    "F1": 0.181,
+    "Brier": 0.2,
+    "NB10": -0.001,
+    "AUPRC_ci": 0.24,
+    "AUPRC_lo": 0.155,
+    "AUPRC_hi": 0.382,
+    "Brier_ci": 0.2,
+    "Brier_lo": 0.149,
+    "Brier_hi": 0.252
+   },
+   {
+    "Outcome": "shock",
+    "Config": "Trajectory/XGBoost",
+    "AUROC": 0.808,
+    "AUROC_lo": 0.745,
+    "AUROC_hi": 0.873,
+    "AUPRC": 0.322,
+    "Bal_acc": 0.686,
+    "Recall": 0.902,
+    "Precision": 0.137,
+    "F1": 0.237,
+    "Brier": 0.126,
+    "NB10": 0.023,
+    "AUPRC_ci": 0.322,
+    "AUPRC_lo": 0.227,
+    "AUPRC_hi": 0.451,
+    "Brier_ci": 0.126,
+    "Brier_lo": 0.09,
+    "Brier_hi": 0.162
+   },
+   {
+    "Outcome": "shock",
+    "Config": "Trajectory/LSTM",
+    "AUROC": 0.742,
+    "AUROC_lo": 0.663,
+    "AUROC_hi": 0.828,
+    "AUPRC": 0.149,
+    "Bal_acc": 0.5,
+    "Recall": 1.0,
+    "Precision": 0.085,
+    "F1": 0.157,
+    "Brier": 0.237,
+    "NB10": -0.017,
+    "AUPRC_ci": 0.149,
+    "AUPRC_lo": 0.103,
+    "AUPRC_hi": 0.244,
+    "Brier_ci": 0.237,
+    "Brier_lo": 0.197,
+    "Brier_hi": 0.274
+   },
+   {
+    "Outcome": "composite",
+    "Config": "Summary/Logistic",
+    "AUROC": 0.862,
+    "AUROC_lo": 0.798,
+    "AUROC_hi": 0.913,
+    "AUPRC": 0.427,
+    "Bal_acc": 0.575,
+    "Recall": 1.0,
+    "Precision": 0.1,
+    "F1": 0.182,
+    "Brier": 0.155,
+    "NB10": -0.0,
+    "AUPRC_ci": 0.427,
+    "AUPRC_lo": 0.306,
+    "AUPRC_hi": 0.589,
+    "Brier_ci": 0.155,
+    "Brier_lo": 0.121,
+    "Brier_hi": 0.198
+   },
+   {
+    "Outcome": "composite",
+    "Config": "Summary/XGBoost",
+    "AUROC": 0.82,
+    "AUROC_lo": 0.748,
+    "AUROC_hi": 0.882,
+    "AUPRC": 0.345,
+    "Bal_acc": 0.708,
+    "Recall": 0.924,
+    "Precision": 0.147,
+    "F1": 0.253,
+    "Brier": 0.13,
+    "NB10": 0.028,
+    "AUPRC_ci": 0.345,
+    "AUPRC_lo": 0.234,
+    "AUPRC_hi": 0.5,
+    "Brier_ci": 0.13,
+    "Brier_lo": 0.091,
+    "Brier_hi": 0.177
+   },
+   {
+    "Outcome": "composite",
+    "Config": "Trajectory/Logistic",
+    "AUROC": 0.875,
+    "AUROC_lo": 0.813,
+    "AUROC_hi": 0.923,
+    "AUPRC": 0.438,
+    "Bal_acc": 0.585,
+    "Recall": 1.0,
+    "Precision": 0.102,
+    "F1": 0.185,
+    "Brier": 0.136,
+    "NB10": 0.002,
+    "AUPRC_ci": 0.438,
+    "AUPRC_lo": 0.306,
+    "AUPRC_hi": 0.579,
+    "Brier_ci": 0.136,
+    "Brier_lo": 0.104,
+    "Brier_hi": 0.174
+   },
+   {
+    "Outcome": "composite",
+    "Config": "Trajectory/XGBoost",
+    "AUROC": 0.846,
+    "AUROC_lo": 0.78,
+    "AUROC_hi": 0.909,
+    "AUPRC": 0.412,
+    "Bal_acc": 0.726,
+    "Recall": 0.924,
+    "Precision": 0.156,
+    "F1": 0.267,
+    "Brier": 0.095,
+    "NB10": 0.032,
+    "AUPRC_ci": 0.412,
+    "AUPRC_lo": 0.297,
+    "AUPRC_hi": 0.537,
+    "Brier_ci": 0.095,
+    "Brier_lo": 0.069,
+    "Brier_hi": 0.128
+   },
+   {
+    "Outcome": "composite",
+    "Config": "Trajectory/LSTM",
+    "AUROC": 0.837,
+    "AUROC_lo": 0.766,
+    "AUROC_hi": 0.897,
+    "AUPRC": 0.272,
+    "Bal_acc": 0.5,
+    "Recall": 1.0,
+    "Precision": 0.086,
+    "F1": 0.159,
+    "Brier": 0.198,
+    "NB10": -0.015,
+    "AUPRC_ci": 0.272,
+    "AUPRC_lo": 0.168,
+    "AUPRC_hi": 0.456,
+    "Brier_ci": 0.198,
+    "Brier_lo": 0.17,
+    "Brier_hi": 0.228
+   }
+  ],
+  "flow": {
+   "shock": {
+    "prev_day0": 134,
+    "at_risk_pts": 329,
+    "incident_pts": 194,
+    "person_days": 5033,
+    "pos": 410,
+    "pts_pos": 194,
+    "tr_pts": 231,
+    "te_pts": 98,
+    "tr_pd": 3469,
+    "te_pd": 1564,
+    "tr_pos": 277,
+    "te_pos": 133,
+    "tr_pts_pos": 136,
+    "te_pts_pos": 58
+   },
+   "aki": {
+    "prev_day0": 66,
+    "at_risk_pts": 397,
+    "incident_pts": 57,
+    "person_days": 10032,
+    "pos": 136,
+    "pts_pos": 57,
+    "tr_pts": 278,
+    "te_pts": 119,
+    "tr_pd": 7045,
+    "te_pd": 2987,
+    "tr_pos": 97,
+    "te_pos": 39,
+    "tr_pts_pos": 40,
+    "te_pts_pos": 17
+   },
+   "composite": {
+    "prev_day0": 167,
+    "at_risk_pts": 296,
+    "incident_pts": 178,
+    "person_days": 4566,
+    "pos": 385,
+    "pts_pos": 178,
+    "tr_pts": 208,
+    "te_pts": 88,
+    "tr_pd": 3186,
+    "te_pd": 1380,
+    "tr_pos": 266,
+    "te_pos": 119,
+    "tr_pts_pos": 125,
+    "te_pts_pos": 53
+   }
+  }
+ }
+}

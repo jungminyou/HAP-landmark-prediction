@@ -1,0 +1,4 @@
+Outcome,AUROC_excl_day,AUROC_incl_day,delta
+AKI,0.772,0.76,-0.013
+Septic shock,0.754,0.778,0.024
+Composite,0.765,0.767,0.002

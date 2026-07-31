@@ -1,0 +1,4 @@
+outcome,person_days_before,person_days_after,person_days_censored,pct_censored,patients_before,patients_after,patients_lost
+shock,5033,3431,1602,31.8,329,324,5
+aki,10032,5714,4318,43.0,397,371,26
+composite,4566,3144,1422,31.1,296,292,4

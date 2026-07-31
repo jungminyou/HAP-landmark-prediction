@@ -1,0 +1,48 @@
+outcome,which,bin,mean_pred,obs_freq,n
+AKI,raw,0,0.022096,0.012279,1303
+AKI,raw,1,0.1415,0.029586,169
+AKI,raw,2,0.246039,0.152941,85
+AKI,raw,3,0.339884,0.0125,80
+AKI,raw,4,0.454637,0.044444,45
+AKI,raw,5,0.551339,0.076923,13
+AKI,raw,6,0.658325,0.285714,14
+AKI,raw,7,0.755411,0.111111,9
+AKI,raw,8,0.850914,0.0,4
+AKI,platt,0,0.024867,0.024971,1722
+Septic shock,raw,0,0.044708,0.033113,302
+Septic shock,raw,1,0.148722,0.058824,170
+Septic shock,raw,2,0.258277,0.06962,158
+Septic shock,raw,3,0.361318,0.188889,90
+Septic shock,raw,4,0.450794,0.172414,58
+Septic shock,raw,5,0.553088,0.189474,95
+Septic shock,raw,6,0.643836,0.184211,38
+Septic shock,raw,7,0.750567,0.390244,41
+Septic shock,raw,8,0.859487,0.327869,61
+Septic shock,raw,9,0.940412,0.4,40
+Septic shock,platt,0,0.046239,0.048561,556
+Septic shock,platt,1,0.137756,0.166667,264
+Septic shock,platt,2,0.229993,0.16,100
+Septic shock,platt,3,0.338334,0.354167,48
+Septic shock,platt,4,0.445915,0.347826,46
+Septic shock,platt,5,0.539716,0.318182,22
+Septic shock,platt,6,0.634886,0.454545,11
+Septic shock,platt,7,0.728324,0.6,5
+Septic shock,platt,8,0.840627,0.0,1
+Composite,raw,0,0.067514,0.0,51
+Composite,raw,1,0.146694,0.011905,168
+Composite,raw,2,0.252168,0.072222,180
+Composite,raw,3,0.364641,0.06993,143
+Composite,raw,4,0.446807,0.130769,130
+Composite,raw,5,0.546212,0.207921,101
+Composite,raw,6,0.648929,0.314815,54
+Composite,raw,7,0.762305,0.392157,51
+Composite,raw,8,0.843372,0.255319,47
+Composite,raw,9,0.929867,0.6,5
+Composite,platt,0,0.0522,0.048193,581
+Composite,platt,1,0.136201,0.191964,224
+Composite,platt,2,0.248611,0.472727,55
+Composite,platt,3,0.347041,0.265306,49
+Composite,platt,4,0.429253,0.125,16
+Composite,platt,5,0.506781,0.333333,3
+Composite,platt,6,0.687813,1.0,1
+Composite,platt,8,0.806595,1.0,1

@@ -1,0 +1,16 @@
+outcome,vital,basis_curves,evr_pc1,evr_pc1_3
+shock,pulse,1941,0.8149,0.9307
+shock,sbp,1941,0.8265,0.9146
+shock,dbp,1941,0.8139,0.9159
+shock,temperature,1939,0.7743,0.8986
+shock,respiration,1939,0.7873,0.9075
+aki,pulse,3551,0.8136,0.916
+aki,sbp,3551,0.7694,0.8825
+aki,dbp,3551,0.8172,0.9107
+aki,temperature,3552,0.7374,0.8818
+aki,respiration,3549,0.7286,0.8636
+composite,pulse,1818,0.8067,0.9218
+composite,sbp,1818,0.8175,0.9144
+composite,dbp,1818,0.8104,0.9128
+composite,temperature,1818,0.7805,0.8976
+composite,respiration,1817,0.7729,0.901

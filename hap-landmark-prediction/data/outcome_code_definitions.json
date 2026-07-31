@@ -1,0 +1,53 @@
+{
+ "coding_system": "ICD-10, as implemented in the Korean Standard Classification of Diseases (KCD) and recorded in the hospital EMR. The extract does not carry a KCD version tag; the accrual period was January 2011 to December 2020, spanning KCD-6 and KCD-7.",
+ "diagnosis_date": "The date the diagnosis was entered in the EMR problem list (a clinical entry date, not a billing-submission date). It is used as the event day; a code entered on the day of pneumonia diagnosis (day 0) is treated as PREVALENT.",
+ "hospital_acquired_pneumonia": {
+  "rule": "An ICD-10 pneumonia code first recorded 48 hours or more after admission.",
+  "qualifying_code_prefixes": [
+   "J12",
+   "J13",
+   "J14",
+   "J15",
+   "J16",
+   "J17",
+   "J18"
+  ],
+  "codes_observed_in_the_analytic_cohort": [
+   "J12.9",
+   "J13",
+   "J15.0",
+   "J15.2",
+   "J15.4",
+   "J15.5",
+   "J15.6",
+   "J15.7",
+   "J15.9",
+   "J16.8",
+   "J17.2",
+   "J17.3",
+   "J18.0",
+   "J18.1",
+   "J18.8",
+   "J18.9"
+  ],
+  "exclusion": "Patients whose pneumonia code appeared within the first 48 hours of admission were excluded (1252 screened -> 463 analysed).",
+  "present_on_admission": "No POA flag exists in the extract. The 48-hour rule is the only community- vs hospital-acquired discriminator available."
+ },
+ "septic_shock": {
+  "codes": [
+   "R57.2"
+  ],
+  "name": "Septic shock",
+  "prevalent_rule": "coded on day 0 -> patient excluded from the septic-shock risk set"
+ },
+ "acute_kidney_injury": {
+  "codes": [
+   "N17.9"
+  ],
+  "name": "Acute kidney failure, unspecified",
+  "prevalent_rule": "coded on day 0 -> patient excluded from the AKI risk set"
+ },
+ "same_day_event": "A patient ceases to be at risk from the day the outcome is first coded; that landmark row is dropped and contributes neither a positive nor a negative label.",
+ "observation_window": "The index day and the following 30 calendar days (days 0 through 30, i.e. 31 calendar-day indices).",
+ "estimand": "The first code-recorded in-hospital complication during days t+1..t+3 while the patient remained under hospital observation. Discharge, death and transfer dates are NOT in the extract; a patient-specific observation endpoint is therefore reconstructed as the last day carrying a vital sign, a laboratory result, a coded diagnosis, or the patient's own outcome (00d_observation_censor.py). A landmark row whose 3-day horizon extends past that endpoint, and in which no outcome occurred, is CENSORED rather than labelled negative."
+}

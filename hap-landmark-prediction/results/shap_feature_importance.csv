@@ -1,0 +1,334 @@
+outcome,feature,block,mean_abs_shap,share_pct
+aki,Eosinophil(#)[Whole blood],laboratory,0.37722,4.82
+aki,Monocyte(%)[Whole blood],laboratory,0.37706,4.81
+aki,vs_SBP_std,vital summary,0.37261,4.76
+aki,Eosinophil(%)[Whole blood],laboratory,0.37128,4.74
+aki,vs_DBP_count,vital summary,0.30125,3.85
+aki,PDW(%)[Whole blood],laboratory,0.28796,3.68
+aki,vs_호흡_mean,vital summary,0.23462,2.99
+aki,CRP (C-Reactive Protein)[Serum],laboratory,0.23411,2.99
+aki,vs_체온_mean,vital summary,0.23284,2.97
+aki,Lymphocyte(%)[Whole blood],laboratory,0.21252,2.71
+aki,vs_DBP_std,vital summary,0.21113,2.7
+aki,LUC(#)[Whole blood],laboratory,0.1896,2.42
+aki,vs_DBP_max,vital summary,0.18786,2.4
+aki,MCH[Whole blood],laboratory,0.18351,2.34
+aki,RBC COUNT[Whole blood],laboratory,0.16228,2.07
+aki,과거력_당뇨,nursing,0.16076,2.05
+aki,vs_호흡_std,vital summary,0.15097,1.93
+aki,MCV[Whole blood],laboratory,0.14587,1.86
+aki,MPV[Whole blood],laboratory,0.14465,1.85
+aki,vs_맥박_min,vital summary,0.13393,1.71
+aki,vs_호흡_median,vital summary,0.12746,1.63
+aki,vs_SBP_min,vital summary,0.12262,1.57
+aki,vs_체온_min,vital summary,0.1227,1.57
+aki,vs_맥박_mean,vital summary,0.11917,1.52
+aki,Age,demographics,0.10936,1.4
+aki,vs_SBP_count,vital summary,0.10855,1.39
+aki,vs_맥박_count,vital summary,0.10783,1.38
+aki,vs_SBP_mean,vital summary,0.10319,1.32
+aki,vs_맥박_max,vital summary,0.10293,1.31
+aki,vs_DBP_median,vital summary,0.10141,1.29
+aki,호흡기계,nursing,0.10046,1.28
+aki,vs_호흡_count,vital summary,0.09974,1.27
+aki,RDW[Whole blood],laboratory,0.09946,1.27
+aki,vs_체온_std,vital summary,0.09872,1.26
+aki,Lymphocyte(#)[Whole blood],laboratory,0.09494,1.21
+aki,Delta neutrophil 1[Whole blood],laboratory,0.09195,1.17
+aki,vs_체온_count,vital summary,0.08684,1.11
+aki,LUC(%)[Whole blood],laboratory,0.0774,0.99
+aki,MCHC[Whole blood],laboratory,0.0765,0.98
+aki,vs_맥박_std,vital summary,0.07506,0.96
+aki,과거력_암,nursing,0.07494,0.96
+aki,과거력_결핵,nursing,0.07164,0.91
+aki,vs_호흡_max,vital summary,0.06926,0.88
+aki,Hct[Whole blood],laboratory,0.06488,0.83
+aki,Monocyte(#)[Whole blood],laboratory,0.06127,0.78
+aki,Neutrophil(%)[Whole blood],laboratory,0.06036,0.77
+aki,Sex,demographics,0.05929,0.76
+aki,vs_DBP_min,vital summary,0.05583,0.71
+aki,Basophil(#)[Whole blood],laboratory,0.05004,0.64
+aki,vs_DBP_mean,vital summary,0.04822,0.62
+aki,vs_맥박_median,vital summary,0.04668,0.6
+aki,vs_SBP_median,vital summary,0.0466,0.59
+aki,Hemoglobin[Whole blood],laboratory,0.04046,0.52
+aki,Polymorphonuclear leukocytes[Whole blood],laboratory,0.03905,0.5
+aki,vs_체온_max,vital summary,0.03708,0.47
+aki,Delta neutrophil 2[Whole blood],laboratory,0.03619,0.46
+aki,Neutrophil(#)[Whole blood],laboratory,0.03614,0.46
+aki,WBC COUNT[Whole blood],laboratory,0.03466,0.44
+aki,vs_호흡_min,vital summary,0.03376,0.43
+aki,vs_체온_median,vital summary,0.03267,0.42
+aki,vs_SBP_max,vital summary,0.02937,0.37
+aki,Thrombotic microangiopathy score[Whole blood],laboratory,0.02687,0.34
+aki,기능평가,nursing,0.0157,0.2
+aki,배뇨_catheter,nursing,0.01115,0.14
+aki,과거력_고혈암,nursing,0.00946,0.12
+aki,신경계_의사소통,nursing,0.0088,0.11
+aki,CRP (high-sensitivity)[Serum],laboratory,0.00536,0.07
+aki,Weakness ,nursing,0.00494,0.06
+aki,소화기계,nursing,0.00497,0.06
+aki,Feeding tube,nursing,0.00494,0.06
+aki,ADL_낙상,nursing,0.00461,0.06
+aki,Basophil(%)[Whole blood],laboratory,0.00305,0.04
+aki,영양상태_체중변화3개월,nursing,0.00202,0.03
+aki,영양상태_체중변화,nursing,0.0024,0.03
+aki,순환기계,nursing,0.00183,0.02
+aki,운동,nursing,0.00102,0.01
+aki,PDW(fL)[Whole blood],laboratory,0.0,0.0
+aki,PLT Count[Whole blood],laboratory,0.0,0.0
+aki,nRBC(%)[Whole blood],laboratory,0.0,0.0
+aki,신경계_지남력,nursing,0.0,0.0
+aki,흡연력,nursing,0.0,0.0
+aki,통증,nursing,0.0,0.0
+aki,배변장애,nursing,0.0,0.0
+aki,배뇨장애,nursing,0.0,0.0
+aki,신경계_마비,nursing,0.0,0.0
+aki,음주력,nursing,0.0,0.0
+aki,보호자,nursing,0.0,0.0
+aki,시력장애,nursing,0.0,0.0
+aki,순환기계_부종,nursing,0.0,0.0
+aki,신경계_정서,nursing,0.0,0.0
+aki,ADL,nursing,0.0,0.0
+aki,과거력_간염,nursing,0.0,0.0
+aki,영양상태_체중변화1개월,nursing,0.0,0.0
+aki,청력장애,nursing,0.0,0.0
+aki,결혼상태,nursing,0.0,0.0
+aki,피부_상처,nursing,0.0,0.0
+aki,ADL_보조기,nursing,0.0,0.0
+aki,수면장애,nursing,0.0,0.0
+aki,투약개수,nursing,0.0,0.0
+aki,입원 및 수술,nursing,0.0,0.0
+aki,소환기계,nursing,0.0,0.0
+composite,sbp_FPCA1_current,vital trajectory,0.25845,5.08
+composite,과거력_고혈암,nursing,0.23546,4.63
+composite,Thrombotic microangiopathy score[Whole blood],laboratory,0.2228,4.38
+composite,pulse_FPCA1_current,vital trajectory,0.20423,4.02
+composite,영양상태_체중변화,nursing,0.19241,3.78
+composite,dbp_FPCA1_current,vital trajectory,0.16439,3.23
+composite,Monocyte(%)[Whole blood],laboratory,0.15262,3.0
+composite,배뇨_catheter,nursing,0.14171,2.79
+composite,신경계_의사소통,nursing,0.1306,2.57
+composite,Monocyte(#)[Whole blood],laboratory,0.12506,2.46
+composite,Neutrophil(#)[Whole blood],laboratory,0.12174,2.39
+composite,과거력_결핵,nursing,0.11476,2.26
+composite,Lymphocyte(%)[Whole blood],laboratory,0.11046,2.17
+composite,Basophil(#)[Whole blood],laboratory,0.10827,2.13
+composite,과거력_당뇨,nursing,0.10779,2.12
+composite,respiration_FPCA1_current,vital trajectory,0.09893,1.95
+composite,dbp_FPCA3_current,vital trajectory,0.09855,1.94
+composite,sbp_FPCA3_current,vital trajectory,0.09524,1.87
+composite,Neutrophil(%)[Whole blood],laboratory,0.09526,1.87
+composite,WBC COUNT[Whole blood],laboratory,0.09007,1.77
+composite,기능평가,nursing,0.07881,1.55
+composite,CRP (C-Reactive Protein)[Serum],laboratory,0.07556,1.49
+composite,Polymorphonuclear leukocytes[Whole blood],laboratory,0.07567,1.49
+composite,순환기계,nursing,0.0752,1.48
+composite,신경계_정서,nursing,0.0742,1.46
+composite,dbp_FPCA2_current,vital trajectory,0.07307,1.44
+composite,temperature_FPCA1_current,vital trajectory,0.07324,1.44
+composite,배뇨장애,nursing,0.07237,1.42
+composite,투약개수,nursing,0.07153,1.41
+composite,과거력_암,nursing,0.06958,1.37
+composite,Feeding tube,nursing,0.06436,1.27
+composite,Basophil(%)[Whole blood],laboratory,0.05971,1.17
+composite,PDW(%)[Whole blood],laboratory,0.05784,1.14
+composite,respiration_FPCA2_current,vital trajectory,0.05763,1.13
+composite,Age,demographics,0.05499,1.08
+composite,Lymphocyte(#)[Whole blood],laboratory,0.05367,1.06
+composite,MPV[Whole blood],laboratory,0.05291,1.04
+composite,Eosinophil(#)[Whole blood],laboratory,0.05205,1.02
+composite,Delta neutrophil 1[Whole blood],laboratory,0.04866,0.96
+composite,소화기계,nursing,0.04895,0.96
+composite,입원 및 수술,nursing,0.04779,0.94
+composite,temperature_FPCA2_current,vital trajectory,0.04686,0.92
+composite,dbp_FPCA1_slope_from_first_obs,vital trajectory,0.0465,0.91
+composite,pulse_FPCA2_current,vital trajectory,0.04229,0.83
+composite,pulse_FPCA3_slope_from_first_obs,vital trajectory,0.03477,0.68
+composite,respiration_FPCA1_slope_from_first_obs,vital trajectory,0.0341,0.67
+composite,영양상태_체중변화3개월,nursing,0.03387,0.67
+composite,Sex,demographics,0.03329,0.65
+composite,Eosinophil(%)[Whole blood],laboratory,0.03217,0.63
+composite,피부_상처,nursing,0.02988,0.59
+composite,sbp_FPCA3_slope_from_first_obs,vital trajectory,0.02888,0.57
+composite,pulse_FPCA2_slope_from_first_obs,vital trajectory,0.02694,0.53
+composite,sbp_FPCA2_slope_from_first_obs,vital trajectory,0.0258,0.51
+composite,dbp_FPCA3_slope_from_first_obs,vital trajectory,0.02543,0.5
+composite,temperature_FPCA2_slope_from_first_obs,vital trajectory,0.02562,0.5
+composite,respiration_FPCA3_current,vital trajectory,0.02363,0.46
+composite,RBC COUNT[Whole blood],laboratory,0.02357,0.46
+composite,운동,nursing,0.02311,0.45
+composite,ADL_낙상,nursing,0.02293,0.45
+composite,Hemoglobin[Whole blood],laboratory,0.02042,0.4
+composite,Delta neutrophil 2[Whole blood],laboratory,0.0198,0.39
+composite,pulse_FPCA1_slope_from_first_obs,vital trajectory,0.01914,0.38
+composite,pulse_FPCA3_current,vital trajectory,0.01875,0.37
+composite,LUC(%)[Whole blood],laboratory,0.0182,0.36
+composite,temperature_FPCA1_slope_from_first_obs,vital trajectory,0.01579,0.31
+composite,MCHC[Whole blood],laboratory,0.0151,0.3
+composite,MCH[Whole blood],laboratory,0.01368,0.27
+composite,CRP (high-sensitivity)[Serum],laboratory,0.01304,0.26
+composite,sbp_FPCA2_current,vital trajectory,0.01268,0.25
+composite,temperature_FPCA3_slope_from_first_obs,vital trajectory,0.01274,0.25
+composite,temperature_FPCA3_current,vital trajectory,0.01197,0.24
+composite,respiration_FPCA2_slope_from_first_obs,vital trajectory,0.01176,0.23
+composite,respiration_FPCA3_slope_from_first_obs,vital trajectory,0.01075,0.21
+composite,Weakness ,nursing,0.01086,0.21
+composite,소환기계,nursing,0.01086,0.21
+composite,sbp_FPCA1_slope_from_first_obs,vital trajectory,0.01025,0.2
+composite,영양상태_체중변화1개월,nursing,0.01032,0.2
+composite,ADL_보조기,nursing,0.00989,0.19
+composite,MCV[Whole blood],laboratory,0.00749,0.15
+composite,과거력_간염,nursing,0.00719,0.14
+composite,Hct[Whole blood],laboratory,0.00555,0.11
+composite,LUC(#)[Whole blood],laboratory,0.00584,0.11
+composite,RDW[Whole blood],laboratory,0.0056,0.11
+composite,PDW(fL)[Whole blood],laboratory,0.00485,0.1
+composite,PLT Count[Whole blood],laboratory,0.00397,0.08
+composite,호흡기계,nursing,0.00404,0.08
+composite,dbp_FPCA2_slope_from_first_obs,vital trajectory,0.0038,0.07
+composite,결혼상태,nursing,0.00127,0.03
+composite,nRBC(%)[Whole blood],laboratory,0.0011,0.02
+composite,pulse_FPCA1_cummean,vital trajectory,0.0,0.0
+composite,pulse_FPCA2_cummean,vital trajectory,0.0,0.0
+composite,pulse_FPCA3_cummean,vital trajectory,0.0,0.0
+composite,sbp_FPCA1_cummean,vital trajectory,0.0,0.0
+composite,sbp_FPCA2_cummean,vital trajectory,0.0,0.0
+composite,sbp_FPCA3_cummean,vital trajectory,0.0,0.0
+composite,dbp_FPCA1_cummean,vital trajectory,0.0,0.0
+composite,dbp_FPCA2_cummean,vital trajectory,0.0,0.0
+composite,dbp_FPCA3_cummean,vital trajectory,0.0,0.0
+composite,temperature_FPCA1_cummean,vital trajectory,0.0,0.0
+composite,temperature_FPCA2_cummean,vital trajectory,0.0,0.0
+composite,temperature_FPCA3_cummean,vital trajectory,0.0,0.0
+composite,respiration_FPCA1_cummean,vital trajectory,0.0,0.0
+composite,respiration_FPCA2_cummean,vital trajectory,0.0,0.0
+composite,respiration_FPCA3_cummean,vital trajectory,0.0,0.0
+composite,신경계_지남력,nursing,0.00024,0.0
+composite,흡연력,nursing,0.00024,0.0
+composite,통증,nursing,0.0,0.0
+composite,배변장애,nursing,0.00024,0.0
+composite,신경계_마비,nursing,0.00024,0.0
+composite,음주력,nursing,0.00024,0.0
+composite,보호자,nursing,0.0,0.0
+composite,시력장애,nursing,0.00024,0.0
+composite,순환기계_부종,nursing,0.00024,0.0
+composite,ADL,nursing,0.0,0.0
+composite,청력장애,nursing,0.00024,0.0
+composite,수면장애,nursing,0.00024,0.0
+shock,sbp_FPCA1_current,vital trajectory,0.66161,10.66
+shock,pulse_FPCA1_current,vital trajectory,0.447,7.2
+shock,과거력_고혈암,nursing,0.40892,6.59
+shock,Neutrophil(%)[Whole blood],laboratory,0.33967,5.47
+shock,Lymphocyte(%)[Whole blood],laboratory,0.31224,5.03
+shock,respiration_FPCA2_slope_from_first_obs,vital trajectory,0.25099,4.05
+shock,dbp_FPCA3_current,vital trajectory,0.22993,3.71
+shock,LUC(%)[Whole blood],laboratory,0.14539,2.34
+shock,temperature_FPCA1_current,vital trajectory,0.13684,2.21
+shock,dbp_FPCA1_current,vital trajectory,0.13194,2.13
+shock,Monocyte(#)[Whole blood],laboratory,0.12664,2.04
+shock,영양상태_체중변화,nursing,0.11695,1.89
+shock,Lymphocyte(#)[Whole blood],laboratory,0.10608,1.71
+shock,respiration_FPCA1_current,vital trajectory,0.10303,1.66
+shock,Polymorphonuclear leukocytes[Whole blood],laboratory,0.10231,1.65
+shock,MPV[Whole blood],laboratory,0.09934,1.6
+shock,WBC COUNT[Whole blood],laboratory,0.08809,1.42
+shock,respiration_FPCA3_slope_from_first_obs,vital trajectory,0.08431,1.36
+shock,Age,demographics,0.08361,1.35
+shock,Sex,demographics,0.08315,1.34
+shock,RBC COUNT[Whole blood],laboratory,0.08253,1.33
+shock,sbp_FPCA2_current,vital trajectory,0.08064,1.3
+shock,배뇨장애,nursing,0.07572,1.22
+shock,신경계_의사소통,nursing,0.07574,1.22
+shock,Eosinophil(%)[Whole blood],laboratory,0.07457,1.2
+shock,Basophil(#)[Whole blood],laboratory,0.07394,1.19
+shock,Hct[Whole blood],laboratory,0.07316,1.18
+shock,sbp_FPCA3_current,vital trajectory,0.07272,1.17
+shock,pulse_FPCA2_slope_from_first_obs,vital trajectory,0.06556,1.06
+shock,LUC(#)[Whole blood],laboratory,0.0653,1.05
+shock,pulse_FPCA3_slope_from_first_obs,vital trajectory,0.06317,1.02
+shock,CRP (C-Reactive Protein)[Serum],laboratory,0.06228,1.0
+shock,Monocyte(%)[Whole blood],laboratory,0.06163,0.99
+shock,dbp_FPCA2_current,vital trajectory,0.05684,0.92
+shock,MCHC[Whole blood],laboratory,0.05704,0.92
+shock,temperature_FPCA2_slope_from_first_obs,vital trajectory,0.05624,0.91
+shock,Delta neutrophil 1[Whole blood],laboratory,0.05651,0.91
+shock,배뇨_catheter,nursing,0.05467,0.88
+shock,respiration_FPCA2_current,vital trajectory,0.05304,0.85
+shock,PDW(%)[Whole blood],laboratory,0.05133,0.83
+shock,Hemoglobin[Whole blood],laboratory,0.04739,0.76
+shock,sbp_FPCA2_slope_from_first_obs,vital trajectory,0.04554,0.73
+shock,Neutrophil(#)[Whole blood],laboratory,0.04278,0.69
+shock,MCV[Whole blood],laboratory,0.0413,0.67
+shock,temperature_FPCA1_slope_from_first_obs,vital trajectory,0.03944,0.64
+shock,pulse_FPCA3_current,vital trajectory,0.03931,0.63
+shock,pulse_FPCA1_slope_from_first_obs,vital trajectory,0.03884,0.63
+shock,respiration_FPCA1_slope_from_first_obs,vital trajectory,0.03707,0.6
+shock,temperature_FPCA2_current,vital trajectory,0.03635,0.59
+shock,temperature_FPCA3_slope_from_first_obs,vital trajectory,0.03668,0.59
+shock,respiration_FPCA3_current,vital trajectory,0.0353,0.57
+shock,dbp_FPCA3_slope_from_first_obs,vital trajectory,0.0325,0.52
+shock,sbp_FPCA1_slope_from_first_obs,vital trajectory,0.0303,0.49
+shock,dbp_FPCA2_slope_from_first_obs,vital trajectory,0.02671,0.43
+shock,과거력_결핵,nursing,0.02654,0.43
+shock,pulse_FPCA2_current,vital trajectory,0.02408,0.39
+shock,MCH[Whole blood],laboratory,0.02413,0.39
+shock,Basophil(%)[Whole blood],laboratory,0.02364,0.38
+shock,RDW[Whole blood],laboratory,0.02284,0.37
+shock,과거력_암,nursing,0.02023,0.33
+shock,temperature_FPCA3_current,vital trajectory,0.01956,0.32
+shock,호흡기계,nursing,0.02005,0.32
+shock,Delta neutrophil 2[Whole blood],laboratory,0.01566,0.25
+shock,신경계_정서,nursing,0.01518,0.24
+shock,sbp_FPCA3_slope_from_first_obs,vital trajectory,0.01376,0.22
+shock,투약개수,nursing,0.01254,0.2
+shock,dbp_FPCA1_slope_from_first_obs,vital trajectory,0.01166,0.19
+shock,Eosinophil(#)[Whole blood],laboratory,0.01149,0.19
+shock,Thrombotic microangiopathy score[Whole blood],laboratory,0.00984,0.16
+shock,피부_상처,nursing,0.00662,0.11
+shock,기능평가,nursing,0.00556,0.09
+shock,ADL_낙상,nursing,0.00547,0.09
+shock,영양상태_체중변화3개월,nursing,0.00356,0.06
+shock,Weakness ,nursing,0.00314,0.05
+shock,CRP (high-sensitivity)[Serum],laboratory,0.00259,0.04
+shock,과거력_당뇨,nursing,0.00218,0.04
+shock,순환기계,nursing,0.00192,0.03
+shock,영양상태_체중변화1개월,nursing,0.0018,0.03
+shock,pulse_FPCA1_cummean,vital trajectory,0.0,0.0
+shock,pulse_FPCA2_cummean,vital trajectory,0.0,0.0
+shock,pulse_FPCA3_cummean,vital trajectory,0.0,0.0
+shock,sbp_FPCA1_cummean,vital trajectory,0.0,0.0
+shock,sbp_FPCA2_cummean,vital trajectory,0.0,0.0
+shock,sbp_FPCA3_cummean,vital trajectory,0.0,0.0
+shock,dbp_FPCA1_cummean,vital trajectory,0.0,0.0
+shock,dbp_FPCA2_cummean,vital trajectory,0.0,0.0
+shock,dbp_FPCA3_cummean,vital trajectory,0.0,0.0
+shock,temperature_FPCA1_cummean,vital trajectory,0.0,0.0
+shock,temperature_FPCA2_cummean,vital trajectory,0.0,0.0
+shock,temperature_FPCA3_cummean,vital trajectory,0.0,0.0
+shock,respiration_FPCA1_cummean,vital trajectory,0.0,0.0
+shock,respiration_FPCA2_cummean,vital trajectory,0.0,0.0
+shock,respiration_FPCA3_cummean,vital trajectory,0.0,0.0
+shock,PDW(fL)[Whole blood],laboratory,0.0,0.0
+shock,PLT Count[Whole blood],laboratory,0.0,0.0
+shock,nRBC(%)[Whole blood],laboratory,0.0,0.0
+shock,신경계_지남력,nursing,0.0,0.0
+shock,흡연력,nursing,0.0,0.0
+shock,통증,nursing,0.0,0.0
+shock,배변장애,nursing,0.0,0.0
+shock,소화기계,nursing,0.0,0.0
+shock,신경계_마비,nursing,0.0,0.0
+shock,음주력,nursing,0.0,0.0
+shock,보호자,nursing,0.0,0.0
+shock,시력장애,nursing,0.0,0.0
+shock,운동,nursing,0.0,0.0
+shock,순환기계_부종,nursing,0.0,0.0
+shock,Feeding tube,nursing,0.0,0.0
+shock,ADL,nursing,0.0,0.0
+shock,과거력_간염,nursing,0.0,0.0
+shock,청력장애,nursing,0.0,0.0
+shock,결혼상태,nursing,0.0,0.0
+shock,ADL_보조기,nursing,0.0,0.0
+shock,수면장애,nursing,0.0,0.0
+shock,입원 및 수술,nursing,0.0,0.0
+shock,소환기계,nursing,0.0,0.0

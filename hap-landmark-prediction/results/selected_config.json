@@ -1,0 +1,23 @@
+{
+ "aki": {
+  "selected": "Summary/XGBoost",
+  "cv_oof_auroc": 0.640381,
+  "runner_up": "Summary/Logistic",
+  "runner_up_cv_oof_auroc": 0.591035,
+  "margin": 0.049345
+ },
+ "shock": {
+  "selected": "Trajectory/XGBoost",
+  "cv_oof_auroc": 0.787275,
+  "runner_up": "Summary/XGBoost",
+  "runner_up_cv_oof_auroc": 0.784102,
+  "margin": 0.003174
+ },
+ "composite": {
+  "selected": "Trajectory/Logistic",
+  "cv_oof_auroc": 0.762078,
+  "runner_up": "Summary/XGBoost",
+  "runner_up_cv_oof_auroc": 0.761757,
+  "margin": 0.000321
+ }
+}

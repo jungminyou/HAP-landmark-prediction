@@ -1,0 +1,11 @@
+# Core package versions used for the results reported in the paper.
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+xgboost==3.3.0
+scipy==1.17.1
+shap==0.52.0
+matplotlib==3.10.8
+
+# Testing (tests/ and CI). Not needed to reproduce the analysis.
+pytest==9.1.1

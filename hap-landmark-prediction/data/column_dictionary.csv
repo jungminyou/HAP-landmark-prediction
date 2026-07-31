@@ -1,0 +1,97 @@
+column,block,dtype,time_varying,description
+PID,key,int64,True,Identifier
+day_from_dx,key,int64,True,Identifier
+respiration_FPCA1,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+respiration_FPCA2,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+respiration_FPCA3,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+pulse_FPCA1,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+pulse_FPCA2,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+pulse_FPCA3,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+temperature_FPCA1,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+temperature_FPCA2,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+temperature_FPCA3,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+sbp_FPCA1,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+sbp_FPCA2,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+sbp_FPCA3,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+dbp_FPCA1,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+dbp_FPCA2,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+dbp_FPCA3,vital_fpca,float64,True,Cumulative day-0-to-landmark fPCA score; recomputed at every landmark day; the only genuinely time-varying block
+Basophil(#)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Basophil(%)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+CRP (C-Reactive Protein)[Serum],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+CRP (high-sensitivity)[Serum],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Delta neutrophil 1[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Delta neutrophil 2[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Eosinophil(#)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Eosinophil(%)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Hct[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Hemoglobin[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+LUC(#)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+LUC(%)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Lymphocyte(#)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Lymphocyte(%)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+MCHC[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+MCH[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+MCV[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+MPV[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Monocyte(#)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Monocyte(%)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Neutrophil(#)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Neutrophil(%)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+PDW(%)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+PDW(fL)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+PLT Count[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Polymorphonuclear leukocytes[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+RBC COUNT[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+RDW[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Thrombotic microangiopathy score[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+WBC COUNT[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+nRBC(%)[Whole blood],laboratory,float64,False,"Complete blood count / CRP, measured at or around diagnosis and carried forward; a fixed baseline covariate in practice"
+Sex,demographics,int64,False,"Fixed baseline covariate, measured at diagnosis"
+Age,demographics,int64,False,"Fixed baseline covariate, measured at diagnosis"
+신경계_지남력,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+흡연력,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+통증,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+배변장애,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+순환기계,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+Weakness ,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+소화기계,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+배뇨장애,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+신경계_마비,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+음주력,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+보호자,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+배뇨_catheter,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+시력장애,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+기능평가,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+호흡기계,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+운동,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+순환기계_부종,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+Feeding tube,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+신경계_정서,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+영양상태_체중변화3개월,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+ADL,nursing,int64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+과거력_당뇨,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+과거력_결핵,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+과거력_고혈암,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+과거력_암,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+영양상태_체중변화,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+신경계_의사소통,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+과거력_간염,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+영양상태_체중변화1개월,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+청력장애,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+결혼상태,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+피부_상처,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+ADL_보조기,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+수면장애,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+투약개수,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+입원 및 수술,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+ADL_낙상,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+소환기계,nursing,float64,False,"Structured nursing assessment item, recorded at or around diagnosis and constant across landmark days"
+first_shock_day,outcome_or_at_risk,float64,False,Event day or per-outcome at-risk indicator defining the landmark risk set
+first_aki_day,outcome_or_at_risk,float64,False,Event day or per-outcome at-risk indicator defining the landmark risk set
+primary_at_risk,outcome_or_at_risk,bool,False,Event day or per-outcome at-risk indicator defining the landmark risk set
+secondary_at_risk,outcome_or_at_risk,bool,False,Event day or per-outcome at-risk indicator defining the landmark risk set
+exploratory_at_risk,outcome_or_at_risk,bool,False,Event day or per-outcome at-risk indicator defining the landmark risk set
+primary_any_early_complication,outcome_or_at_risk,int64,False,Event day or per-outcome at-risk indicator defining the landmark risk set
+secondary_septic_shock,outcome_or_at_risk,int64,False,Event day or per-outcome at-risk indicator defining the landmark risk set
+exploratory_any_AKI,outcome_or_at_risk,int64,False,Event day or per-outcome at-risk indicator defining the landmark risk set
