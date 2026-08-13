@@ -416,6 +416,15 @@ _p=CFG.RESULTS_DIR/"selected_config.json"
 _json.dump(_sel,open(_p,"w"),indent=1)
 print("")
 print("wrote "+str(_p))
+
+# --- persist the FULL CV ranking for Multimedia Appendix 4, Table S4 ---
+import csv as _csv
+with open(CFG.RESULTS_DIR/"cv_selection_full.csv","w",newline="") as _f:
+    _w=_csv.writer(_f); _w.writerow(["outcome","config","cv_oof_auroc","cv_oof_ap"])
+    for _o,_rank in SELECTION_LOG.items():
+        for _c,_au,_ap in _rank:
+            _w.writerow([_o,_c,round(float(_au),6),round(float(_ap),6)])
+print("wrote "+str(CFG.RESULTS_DIR/"cv_selection_full.csv"))
 for _o,_v in _sel.items():
     _cfg=CFG.BEST_CONFIG.get(_o)
     _flag=""  if _cfg==_v["selected"] else "   <-- config.BEST_CONFIG DIFFERS"

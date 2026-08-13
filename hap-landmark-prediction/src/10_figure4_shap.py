@@ -172,7 +172,7 @@ def get_work(outcome, df):
 
 _shap_store=[]
 # Figure 4 is emitted as THREE standalone panels (4A/4B/4C), one per outcome, rather than a
-# single 1x3 composite.  The combined figure was 6538x2335 px, far outside JMIR's figure
+# single 1x3 composite.  The combined figure was 6538x2335 px, far outside typical journal figure-size
 # guidance, and the y-axis feature labels became unreadable when scaled to a printable width.
 # FIX: the representation follows CFG.BEST_CONFIG.  TreeSHAP needs a tree ensemble, so an
 # outcome whose selected model is XGBoost is explained with EXACTLY that model; an outcome

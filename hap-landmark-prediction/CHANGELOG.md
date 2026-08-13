@@ -1,5 +1,27 @@
 # Changelog
 
+## Journal transition and CV-selection transparency (peer-review revision 6)
+
+Prepared for submission to BMC Geriatrics; no analysis or numerical change.
+
+### Added
+- **`results/cv_selection_full.csv`** — the full 5-configuration training-set cross-validation
+  ranking (out-of-fold AUROC and AP) per outcome, written by `02_nested_cv_selection.py`. The
+  selected/runner-up values match `results/selected_config.json` unchanged; the file backs the
+  new appendix table reporting all cross-validation AUROCs (Additional file 4, Table S4).
+
+### Changed
+- **`src/02_nested_cv_selection.py`** — now persists the full CV ranking (previously only the
+  winner and runner-up were written to `selected_config.json`; the full ranking was printed to
+  the console only). Selection logic is untouched.
+- **`figures/jmir_1200px/` renamed to `figures/submission_1200px/`** — journal-neutral name for
+  the 1200 px derivative figures. `figure_manifest.json` keys and paths, `check_repo.py`, and
+  `README.md` updated; file hashes are unchanged and the manifest check passes.
+- **`src/10_figure4_shap.py`** — comment wording made journal-neutral.
+
+Historical entries below retain their original wording, including references to the earlier
+JMIR submission, as an accurate record of past revisions.
+
 ## Submission polish (peer-review revision 5)
 
 Release-hygiene cleanup for the JMIR submission; no analysis or numerical change.

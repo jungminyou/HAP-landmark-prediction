@@ -1,5 +1,5 @@
 {
-  "description": "Canonical figure provenance from one deterministic real-data run (OMP_NUM_THREADS=1, n_jobs=1). Figure 4 is the single merged Figure4_SHAP.png with a 2x2 A/B/C layout (landscape ratio ~1.38 matching the manuscript figure box). jmir_1200px/ are programmatic resizes (max side 1200 px, white bg).",
+  "description": "Canonical figure provenance from one deterministic real-data run (OMP_NUM_THREADS=1, n_jobs=1). Figure 4 is the single merged Figure4_SHAP.png with a 2x2 A/B/C layout (landscape ratio ~1.38 matching the manuscript figure box). submission_1200px/ are programmatic resizes (max side 1200 px, white bg).",
   "run": "real-data deterministic clean run",
   "submitted_figures": [
     "Figure1_landmark_design.png",
@@ -18,8 +18,8 @@
         ],
         "sha256": "5a0c3435bea3e6a2f4a0de7d68e57f26a28efe839d6b200bfcd5c7565d018970"
       },
-      "jmir_1200px": {
-        "file": "figures/jmir_1200px/Figure1_landmark_design.png",
+      "submission_1200px": {
+        "file": "figures/submission_1200px/Figure1_landmark_design.png",
         "size": [
           1200,
           824
@@ -37,8 +37,8 @@
         ],
         "sha256": "bc3975227c5d9eb118fcb1521c163a8e500fe62b1e7c3fcb7e19f5723bcae568"
       },
-      "jmir_1200px": {
-        "file": "figures/jmir_1200px/Figure2_ROC_PR.png",
+      "submission_1200px": {
+        "file": "figures/submission_1200px/Figure2_ROC_PR.png",
         "size": [
           1200,
           589
@@ -56,8 +56,8 @@
         ],
         "sha256": "6274dc7a687a3ad725e2531e42b83be81d5b0867fedfc7efe17c78db4361d408"
       },
-      "jmir_1200px": {
-        "file": "figures/jmir_1200px/Figure3_DCA_Calibration.png",
+      "submission_1200px": {
+        "file": "figures/submission_1200px/Figure3_DCA_Calibration.png",
         "size": [
           1200,
           583
@@ -75,8 +75,8 @@
         ],
         "sha256": "553529d7a01d5c4ec1b6cdb0a6a511aedfd056f78181d70865af244e578b63c8"
       },
-      "jmir_1200px": {
-        "file": "figures/jmir_1200px/Figure4A_SHAP_aki.png",
+      "submission_1200px": {
+        "file": "figures/submission_1200px/Figure4A_SHAP_aki.png",
         "size": [
           1200,
           879
@@ -94,8 +94,8 @@
         ],
         "sha256": "bcb5d3c45dec1c9cd95875ea09febbf817631c6e00c257c43700362576db9cc5"
       },
-      "jmir_1200px": {
-        "file": "figures/jmir_1200px/Figure4B_SHAP_shock.png",
+      "submission_1200px": {
+        "file": "figures/submission_1200px/Figure4B_SHAP_shock.png",
         "size": [
           1200,
           865
@@ -113,8 +113,8 @@
         ],
         "sha256": "17896c68f3f9807ce1a6c823771d3a840081bf3d4e3c8cfe8998fb18ea78aac8"
       },
-      "jmir_1200px": {
-        "file": "figures/jmir_1200px/Figure4C_SHAP_composite.png",
+      "submission_1200px": {
+        "file": "figures/submission_1200px/Figure4C_SHAP_composite.png",
         "size": [
           1200,
           869
@@ -132,8 +132,8 @@
         ],
         "sha256": "9a6e9c9f36dd3705c48b0bbfa9a6c23a7ff654593350484c8245d32831fea34d"
       },
-      "jmir_1200px": {
-        "file": "figures/jmir_1200px/Figure4_SHAP.png",
+      "submission_1200px": {
+        "file": "figures/submission_1200px/Figure4_SHAP.png",
         "size": [
           1200,
           868

@@ -271,7 +271,7 @@ def main() -> None:
             print(f"         {oc:13s} recalibrated NB positive over {band}")
 
     print("\n8. figures match their manifest (single-run, hash-verified)")
-    # Guards P0-1: figures/ and figures/jmir_1200px/ must not drift to different runs.
+    # Guards P0-1: figures/ and figures/submission_1200px/ must not drift to different runs.
     # figure_manifest.json records the SHA-256 of every full-resolution PNG and its 1200px
     # derivative; here we recompute and compare, and confirm the derivative is <=1200 px.
     import hashlib
@@ -294,7 +294,7 @@ def main() -> None:
             got = hashlib.sha256(full.read_bytes()).hexdigest()
             check(f"   {name}: full-resolution SHA-256 matches manifest",
                   got == entry["full_resolution"]["sha256"], "file changed since manifest")
-            small = entry.get("jmir_1200px")
+            small = entry.get("submission_1200px")
             if small:
                 sp = ROOT / small["file"]
                 if sp.exists():

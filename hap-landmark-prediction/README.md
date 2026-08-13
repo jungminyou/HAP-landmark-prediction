@@ -222,7 +222,7 @@ data/
 models/         fitted model, preprocessing object, calibrator and ordered feature list
                 for the selected configuration of each outcome (see MODEL_CARD.md)
 results/        every table and figure input reported in the paper
-figures/        Figures 2, 3 and 4A–4C (jmir_1200px/ holds journal-spec copies)
+figures/        Figures 2, 3 and 4A–4C (submission_1200px/ holds journal-spec 1200 px copies)
 ```
 
 ## What is deliberately **not** here
@@ -240,6 +240,9 @@ figures/        Figures 2, 3 and 4A–4C (jmir_1200px/ holds journal-spec copies
   reproduced verbatim; figure labels are mapped to English for display only.
 * Everything is deterministic: one seed (`config.RNG_SEED = 260617`) governs the patient-level
   split, the cross-validation folds and model initialization.
+* `results/cv_selection_full.csv` is written by `02` and records the full 5-configuration
+  cross-validation ranking (out-of-fold AUROC and AP) per outcome; it backs the appendix
+  table of cross-validation AUROCs (Additional file 4, Table S4).
 * `results/selected_config.json` is written by `02` and records the CV winner, the runner-up and
   the margin. `config.BEST_CONFIG` must agree with it; on a real-data run `check_repo.py` fails
   (non-zero exit) if it does not, and `run_all.sh` stops there rather than silently continuing.

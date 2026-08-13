@@ -1,0 +1,16 @@
+outcome,config,cv_oof_auroc,cv_oof_ap
+aki,Summary/XGBoost,0.640381,0.051239
+aki,Summary/Logistic,0.591035,0.036097
+aki,Trajectory/XGBoost,0.513459,0.033584
+aki,Trajectory/LSTM,0.480454,0.021277
+aki,Trajectory/Logistic,0.468815,0.026416
+shock,Trajectory/XGBoost,0.787275,0.423352
+shock,Summary/XGBoost,0.784102,0.408545
+shock,Trajectory/Logistic,0.782753,0.300643
+shock,Summary/Logistic,0.782613,0.33851
+shock,Trajectory/LSTM,0.700431,0.189676
+composite,Trajectory/Logistic,0.762078,0.369724
+composite,Summary/XGBoost,0.761757,0.305972
+composite,Summary/Logistic,0.757533,0.337662
+composite,Trajectory/XGBoost,0.757096,0.334408
+composite,Trajectory/LSTM,0.664563,0.182243
