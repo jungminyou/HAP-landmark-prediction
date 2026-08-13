@@ -1,7 +1,7 @@
 # Landmark dynamic prediction of septic shock, AKI and their composite in older adults with hospital-acquired pneumonia
 
 Analysis code, fitted model objects and result tables for the manuscript submitted to the
-*Journal of Medical Internet Research*.
+*BMC Geriatrics*.
 
 The study asks three questions, in parallel, for three complications of hospital-acquired
 pneumonia (HAP) in patients aged 65 or older:
