@@ -227,7 +227,7 @@ def main() -> None:
               "Platt/isotonic differ; re-run 03 then 12 for this outcome")
 
     print("\n6. fPCA explained-variance diagnostics match the reported ranges")
-    # The manuscript and Multimedia Appendix 5 report, across the five vital signs,
+    # The manuscript and Additional file 5 report, across the five vital signs,
     # that the first three fPCA components explain 86-93% of the variance (first
     # component 73-83%). Those ranges come directly from this file; verify they still
     # hold so text and released diagnostics cannot drift apart (as they did before the
