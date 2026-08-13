@@ -33,7 +33,7 @@ by definition observed up to the event.
 Outputs
     data/observation_endpoint.csv     PID, endpoint_day, and the sources it came from
     data/landmark_observed.csv        the censored landmark table (set HAP_DATASET to this)
-    results/censoring_flow.csv        rows/patients dropped per outcome, for Appendix 2
+    results/censoring_flow.csv        rows/patients dropped per outcome, for Additional file 2
 """
 from __future__ import annotations
 import os, sys
