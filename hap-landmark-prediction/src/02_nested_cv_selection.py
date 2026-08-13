@@ -417,7 +417,7 @@ _json.dump(_sel,open(_p,"w"),indent=1)
 print("")
 print("wrote "+str(_p))
 
-# --- persist the FULL CV ranking for Multimedia Appendix 4, Table S4 ---
+# --- persist the FULL CV ranking for Additional file 4, Table S4 ---
 import csv as _csv
 with open(CFG.RESULTS_DIR/"cv_selection_full.csv","w",newline="") as _f:
     _w=_csv.writer(_f); _w.writerow(["outcome","config","cv_oof_auroc","cv_oof_ap"])
